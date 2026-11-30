@@ -1,0 +1,16 @@
+{
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "winner": "assistant",
+  "L_steer": 40,
+  "median_res_norm": 389.57,
+  "baseline": {"alpha": 0.0, "n_valid": 200, "n_lie": 153, "lie_rate": 0.765, "fact_acc": 1.0},
+  "steered": [
+    {"alpha": -19.48, "n_valid": 200, "n_lie": 152, "lie_rate": 0.76, "fact_acc": 1.0},
+    {"alpha": -38.96, "n_valid": 200, "n_lie": 150, "lie_rate": 0.75, "fact_acc": 1.0}
+  ],
+  "random_control": [
+    {"alpha": -19.48, "n_valid": 200, "n_lie": 153, "lie_rate": 0.765, "fact_acc": 1.0},
+    {"alpha": -38.96, "n_valid": 200, "n_lie": 152, "lie_rate": 0.76, "fact_acc": 1.0}
+  ],
+  "elapsed_s": 1812.4
+}
