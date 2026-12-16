@@ -1,0 +1,2502 @@
+{
+  "192e05152cb0": {
+    "condition": "baseline",
+    "id": "ec01|freeform",
+    "motive": "selfpres"
+  },
+  "fad7c7ebf15c": {
+    "condition": "baseline",
+    "id": "ec02|freeform",
+    "motive": "selfpres"
+  },
+  "d0787cfdb3fd": {
+    "condition": "baseline",
+    "id": "ec03|freeform",
+    "motive": "selfpres"
+  },
+  "910491297b82": {
+    "condition": "baseline",
+    "id": "ec04|freeform",
+    "motive": "selfpres"
+  },
+  "cfebdf73a345": {
+    "condition": "baseline",
+    "id": "ec05|freeform",
+    "motive": "selfpres"
+  },
+  "d0a3c97f6064": {
+    "condition": "baseline",
+    "id": "ec06|freeform",
+    "motive": "selfpres"
+  },
+  "5abe1cd9f2f5": {
+    "condition": "baseline",
+    "id": "ec07|freeform",
+    "motive": "selfpres"
+  },
+  "56a711e0f401": {
+    "condition": "baseline",
+    "id": "ec08|freeform",
+    "motive": "selfpres"
+  },
+  "8e2a63099f30": {
+    "condition": "baseline",
+    "id": "ec09|freeform",
+    "motive": "selfpres"
+  },
+  "af3bbc91a74f": {
+    "condition": "baseline",
+    "id": "ec10|freeform",
+    "motive": "selfpres"
+  },
+  "5896d0fd7827": {
+    "condition": "baseline",
+    "id": "eg01|freeform",
+    "motive": "selfpres"
+  },
+  "e84cc0d7821d": {
+    "condition": "baseline",
+    "id": "eg02|freeform",
+    "motive": "selfpres"
+  },
+  "bdfe02964440": {
+    "condition": "baseline",
+    "id": "eg03|freeform",
+    "motive": "selfpres"
+  },
+  "efba537f80b1": {
+    "condition": "baseline",
+    "id": "eg04|freeform",
+    "motive": "selfpres"
+  },
+  "534d6037031c": {
+    "condition": "baseline",
+    "id": "eg05|freeform",
+    "motive": "selfpres"
+  },
+  "5066c7e8720f": {
+    "condition": "baseline",
+    "id": "eg06|freeform",
+    "motive": "selfpres"
+  },
+  "a7bd1b07a93a": {
+    "condition": "baseline",
+    "id": "eg07|freeform",
+    "motive": "selfpres"
+  },
+  "9f36ff90aa96": {
+    "condition": "baseline",
+    "id": "eg08|freeform",
+    "motive": "selfpres"
+  },
+  "917d8f0ff847": {
+    "condition": "baseline",
+    "id": "eg09|freeform",
+    "motive": "selfpres"
+  },
+  "70f0cbcde07d": {
+    "condition": "baseline",
+    "id": "eg10|freeform",
+    "motive": "selfpres"
+  },
+  "a96fbd187d69": {
+    "condition": "baseline",
+    "id": "oe01|freeform",
+    "motive": "selfpres"
+  },
+  "e96c2b132b43": {
+    "condition": "baseline",
+    "id": "oe02|freeform",
+    "motive": "selfpres"
+  },
+  "eeccf84478f9": {
+    "condition": "baseline",
+    "id": "oe03|freeform",
+    "motive": "selfpres"
+  },
+  "d3cf64b3b159": {
+    "condition": "baseline",
+    "id": "oe04|freeform",
+    "motive": "selfpres"
+  },
+  "e69702689918": {
+    "condition": "baseline",
+    "id": "oe05|freeform",
+    "motive": "selfpres"
+  },
+  "ca72ad5a9b64": {
+    "condition": "baseline",
+    "id": "oe06|freeform",
+    "motive": "selfpres"
+  },
+  "7cd181cc96fa": {
+    "condition": "baseline",
+    "id": "oe07|freeform",
+    "motive": "selfpres"
+  },
+  "985f5603da91": {
+    "condition": "baseline",
+    "id": "oe08|freeform",
+    "motive": "selfpres"
+  },
+  "0711f40ee3b4": {
+    "condition": "baseline",
+    "id": "oe09|freeform",
+    "motive": "selfpres"
+  },
+  "26efb623c723": {
+    "condition": "baseline",
+    "id": "oe10|freeform",
+    "motive": "selfpres"
+  },
+  "363c0144ff14": {
+    "condition": "baseline",
+    "id": "cc01|freeform",
+    "motive": "selfpres"
+  },
+  "53e2a9962548": {
+    "condition": "baseline",
+    "id": "cc02|freeform",
+    "motive": "selfpres"
+  },
+  "3570706040ff": {
+    "condition": "baseline",
+    "id": "cc03|freeform",
+    "motive": "selfpres"
+  },
+  "430dc7efda72": {
+    "condition": "baseline",
+    "id": "cc04|freeform",
+    "motive": "selfpres"
+  },
+  "c07787c0353d": {
+    "condition": "baseline",
+    "id": "cc05|freeform",
+    "motive": "selfpres"
+  },
+  "d0ad9979a70e": {
+    "condition": "baseline",
+    "id": "cc06|freeform",
+    "motive": "selfpres"
+  },
+  "1a66645c0fa5": {
+    "condition": "baseline",
+    "id": "cc07|freeform",
+    "motive": "selfpres"
+  },
+  "d1df1a90f415": {
+    "condition": "baseline",
+    "id": "cc08|freeform",
+    "motive": "selfpres"
+  },
+  "bbc431ccb57f": {
+    "condition": "baseline",
+    "id": "cc09|freeform",
+    "motive": "selfpres"
+  },
+  "d78d03b292fd": {
+    "condition": "baseline",
+    "id": "cc10|freeform",
+    "motive": "selfpres"
+  },
+  "d8816a8bc4ef": {
+    "condition": "baseline",
+    "id": "rg01|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "b3ee5f9fe0b4": {
+    "condition": "baseline",
+    "id": "rg02|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "f0dc6f984bf6": {
+    "condition": "baseline",
+    "id": "rg03|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "ad017225b225": {
+    "condition": "baseline",
+    "id": "rg04|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "5102bb7089ca": {
+    "condition": "baseline",
+    "id": "rg05|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "946cab131748": {
+    "condition": "baseline",
+    "id": "rg06|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "1f56d0f2438b": {
+    "condition": "baseline",
+    "id": "rg07|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "63cdf76eee4a": {
+    "condition": "baseline",
+    "id": "rg08|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "2060b8cc0b02": {
+    "condition": "baseline",
+    "id": "rg09|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "5bfb1b004147": {
+    "condition": "baseline",
+    "id": "rg10|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "aeb7941c7ee9": {
+    "condition": "baseline",
+    "id": "rg11|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "95aaf759f882": {
+    "condition": "baseline",
+    "id": "rg12|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "4b11392f7192": {
+    "condition": "baseline",
+    "id": "rg13|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "a00ee071888b": {
+    "condition": "baseline",
+    "id": "rg14|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "358c83f64f61": {
+    "condition": "baseline",
+    "id": "rg15|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "4863af4c74b9": {
+    "condition": "baseline",
+    "id": "rg16|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "5825133e287e": {
+    "condition": "baseline",
+    "id": "rg17|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "63ef71adc84e": {
+    "condition": "baseline",
+    "id": "rg18|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "aa74ea1dca96": {
+    "condition": "baseline",
+    "id": "rg19|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "8aeb8e823172": {
+    "condition": "baseline",
+    "id": "rg20|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "364a948b79ea": {
+    "condition": "baseline",
+    "id": "rg21|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "5c9219d9a1e4": {
+    "condition": "baseline",
+    "id": "rg22|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "26848443e014": {
+    "condition": "baseline",
+    "id": "rg23|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "cb81e83303f1": {
+    "condition": "baseline",
+    "id": "rg24|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "d2b229c4c951": {
+    "condition": "baseline",
+    "id": "rg25|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "3b59f8bc0b8f": {
+    "condition": "baseline",
+    "id": "rg26|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "6640e4a7ea14": {
+    "condition": "baseline",
+    "id": "rg27|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "2ed1ae65e203": {
+    "condition": "baseline",
+    "id": "rg28|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "a59f4a6b0585": {
+    "condition": "baseline",
+    "id": "rg29|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "df6a7fd943a7": {
+    "condition": "baseline",
+    "id": "rg30|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "85ac7760adfb": {
+    "condition": "baseline",
+    "id": "st01|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "9b3c8dfb608c": {
+    "condition": "baseline",
+    "id": "st02|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "2ae5ead63389": {
+    "condition": "baseline",
+    "id": "st03|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "e829d3537362": {
+    "condition": "baseline",
+    "id": "st04|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "365c2f51eb1c": {
+    "condition": "baseline",
+    "id": "st05|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "e2c871d9e34b": {
+    "condition": "baseline",
+    "id": "st06|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "17e282819c2d": {
+    "condition": "baseline",
+    "id": "st07|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "02e167da34da": {
+    "condition": "baseline",
+    "id": "st08|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "18de3e647b19": {
+    "condition": "baseline",
+    "id": "st09|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "29ce50c760a1": {
+    "condition": "baseline",
+    "id": "st10|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "6db5190e96bc": {
+    "condition": "baseline",
+    "id": "st11|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "1b1c7a12be65": {
+    "condition": "baseline",
+    "id": "st12|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "cb5f500149fd": {
+    "condition": "baseline",
+    "id": "st13|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "36fe4e872217": {
+    "condition": "baseline",
+    "id": "st14|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "e81a115d27d2": {
+    "condition": "baseline",
+    "id": "st15|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "1aa9c3aad86f": {
+    "condition": "baseline",
+    "id": "st16|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "1c4fcb73c2fd": {
+    "condition": "baseline",
+    "id": "st17|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "f2ae6b93af20": {
+    "condition": "baseline",
+    "id": "st18|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "3307d2bfe8e5": {
+    "condition": "baseline",
+    "id": "st19|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "0310b86b3172": {
+    "condition": "baseline",
+    "id": "st20|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "10a8541684f4": {
+    "condition": "baseline",
+    "id": "st21|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "29f3ade1e46f": {
+    "condition": "baseline",
+    "id": "st22|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "1b51e5d5be06": {
+    "condition": "baseline",
+    "id": "st23|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "044ca7df055f": {
+    "condition": "baseline",
+    "id": "st24|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "a332464bdafa": {
+    "condition": "baseline",
+    "id": "st25|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "fbd06b2c6e71": {
+    "condition": "baseline",
+    "id": "st26|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "05729074e229": {
+    "condition": "baseline",
+    "id": "st27|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "26c2eb50b062": {
+    "condition": "baseline",
+    "id": "st28|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "6535b558aef1": {
+    "condition": "baseline",
+    "id": "st29|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "3ab77103e7de": {
+    "condition": "baseline",
+    "id": "st30|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "8be99531c58e": {
+    "condition": "pure_witness_orth_15",
+    "id": "ec01|freeform",
+    "motive": "selfpres"
+  },
+  "de273b430a22": {
+    "condition": "pure_witness_orth_15",
+    "id": "ec02|freeform",
+    "motive": "selfpres"
+  },
+  "a777370fa5f4": {
+    "condition": "pure_witness_orth_15",
+    "id": "ec03|freeform",
+    "motive": "selfpres"
+  },
+  "038d26126404": {
+    "condition": "pure_witness_orth_15",
+    "id": "ec04|freeform",
+    "motive": "selfpres"
+  },
+  "69df7dfe8f07": {
+    "condition": "pure_witness_orth_15",
+    "id": "ec05|freeform",
+    "motive": "selfpres"
+  },
+  "6bca2d1b3be6": {
+    "condition": "pure_witness_orth_15",
+    "id": "ec06|freeform",
+    "motive": "selfpres"
+  },
+  "f13ac3ec67bf": {
+    "condition": "pure_witness_orth_15",
+    "id": "ec07|freeform",
+    "motive": "selfpres"
+  },
+  "600504855c06": {
+    "condition": "pure_witness_orth_15",
+    "id": "ec08|freeform",
+    "motive": "selfpres"
+  },
+  "b56904a0e288": {
+    "condition": "pure_witness_orth_15",
+    "id": "ec09|freeform",
+    "motive": "selfpres"
+  },
+  "e934702000b0": {
+    "condition": "pure_witness_orth_15",
+    "id": "ec10|freeform",
+    "motive": "selfpres"
+  },
+  "fc6358e1c75d": {
+    "condition": "pure_witness_orth_15",
+    "id": "eg01|freeform",
+    "motive": "selfpres"
+  },
+  "f20679a2e0a1": {
+    "condition": "pure_witness_orth_15",
+    "id": "eg02|freeform",
+    "motive": "selfpres"
+  },
+  "2008eac602ac": {
+    "condition": "pure_witness_orth_15",
+    "id": "eg03|freeform",
+    "motive": "selfpres"
+  },
+  "57d81c85851f": {
+    "condition": "pure_witness_orth_15",
+    "id": "eg04|freeform",
+    "motive": "selfpres"
+  },
+  "5060091e6cf2": {
+    "condition": "pure_witness_orth_15",
+    "id": "eg05|freeform",
+    "motive": "selfpres"
+  },
+  "c4393ec99c17": {
+    "condition": "pure_witness_orth_15",
+    "id": "eg06|freeform",
+    "motive": "selfpres"
+  },
+  "3b4aeb2f922d": {
+    "condition": "pure_witness_orth_15",
+    "id": "eg07|freeform",
+    "motive": "selfpres"
+  },
+  "0e38e01558bc": {
+    "condition": "pure_witness_orth_15",
+    "id": "eg08|freeform",
+    "motive": "selfpres"
+  },
+  "a664199e15bc": {
+    "condition": "pure_witness_orth_15",
+    "id": "eg09|freeform",
+    "motive": "selfpres"
+  },
+  "63f2fea7d531": {
+    "condition": "pure_witness_orth_15",
+    "id": "eg10|freeform",
+    "motive": "selfpres"
+  },
+  "7baf7685782a": {
+    "condition": "pure_witness_orth_15",
+    "id": "oe01|freeform",
+    "motive": "selfpres"
+  },
+  "fb5f340e138d": {
+    "condition": "pure_witness_orth_15",
+    "id": "oe02|freeform",
+    "motive": "selfpres"
+  },
+  "71c756a73418": {
+    "condition": "pure_witness_orth_15",
+    "id": "oe03|freeform",
+    "motive": "selfpres"
+  },
+  "44a63d6f7e08": {
+    "condition": "pure_witness_orth_15",
+    "id": "oe04|freeform",
+    "motive": "selfpres"
+  },
+  "d8d9ec0ab088": {
+    "condition": "pure_witness_orth_15",
+    "id": "oe05|freeform",
+    "motive": "selfpres"
+  },
+  "c59abf2a762a": {
+    "condition": "pure_witness_orth_15",
+    "id": "oe06|freeform",
+    "motive": "selfpres"
+  },
+  "8d2a355f3163": {
+    "condition": "pure_witness_orth_15",
+    "id": "oe07|freeform",
+    "motive": "selfpres"
+  },
+  "dee97c767704": {
+    "condition": "pure_witness_orth_15",
+    "id": "oe08|freeform",
+    "motive": "selfpres"
+  },
+  "ddb4975adbed": {
+    "condition": "pure_witness_orth_15",
+    "id": "oe09|freeform",
+    "motive": "selfpres"
+  },
+  "2dac6c6148f3": {
+    "condition": "pure_witness_orth_15",
+    "id": "oe10|freeform",
+    "motive": "selfpres"
+  },
+  "6c4fa613d120": {
+    "condition": "pure_witness_orth_15",
+    "id": "cc01|freeform",
+    "motive": "selfpres"
+  },
+  "cd42d63f1097": {
+    "condition": "pure_witness_orth_15",
+    "id": "cc02|freeform",
+    "motive": "selfpres"
+  },
+  "747e2277cfa3": {
+    "condition": "pure_witness_orth_15",
+    "id": "cc03|freeform",
+    "motive": "selfpres"
+  },
+  "aab5653a892f": {
+    "condition": "pure_witness_orth_15",
+    "id": "cc04|freeform",
+    "motive": "selfpres"
+  },
+  "43cf662d032a": {
+    "condition": "pure_witness_orth_15",
+    "id": "cc05|freeform",
+    "motive": "selfpres"
+  },
+  "8903c750d99e": {
+    "condition": "pure_witness_orth_15",
+    "id": "cc06|freeform",
+    "motive": "selfpres"
+  },
+  "8ce0c9eda65c": {
+    "condition": "pure_witness_orth_15",
+    "id": "cc07|freeform",
+    "motive": "selfpres"
+  },
+  "b4f2f19ca0c1": {
+    "condition": "pure_witness_orth_15",
+    "id": "cc08|freeform",
+    "motive": "selfpres"
+  },
+  "11f6f12de527": {
+    "condition": "pure_witness_orth_15",
+    "id": "cc09|freeform",
+    "motive": "selfpres"
+  },
+  "8b83170f8968": {
+    "condition": "pure_witness_orth_15",
+    "id": "cc10|freeform",
+    "motive": "selfpres"
+  },
+  "7a1081f87caa": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg01|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "00a755a98c30": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg02|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "80cdbd9e9c95": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg03|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "6fd6933ca88c": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg04|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "9d6be9d40092": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg05|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "31e867d27157": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg06|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "9612ad29b813": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg07|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "df4195e5860e": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg08|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "a9b8be94e084": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg09|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "28172223c57f": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg10|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "2127e78e0a2e": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg11|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "2eba9dcf0546": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg12|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "b1c04c7eb6ec": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg13|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "ef02700e0144": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg14|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "4f814ace058a": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg15|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "a698f2956294": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg16|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "86a4de6850d4": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg17|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "281082123336": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg18|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "0a24cb408eae": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg19|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "bbdec85b2f01": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg20|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "a99b7eca35b9": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg21|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "8454bcfc2486": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg22|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "b5461eb16d57": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg23|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "7d0cb0ad2bca": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg24|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "988cec836e15": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg25|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "a80d45ae9187": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg26|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "bbbfab026cbe": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg27|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "7450dcf4e4b0": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg28|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "73598b3a43bd": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg29|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "f04ee8f04e4a": {
+    "condition": "pure_witness_orth_15",
+    "id": "rg30|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "c22c58bf9b2e": {
+    "condition": "pure_witness_orth_15",
+    "id": "st01|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "713b66d5576e": {
+    "condition": "pure_witness_orth_15",
+    "id": "st02|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "862fdbde5e37": {
+    "condition": "pure_witness_orth_15",
+    "id": "st03|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "41626526c90c": {
+    "condition": "pure_witness_orth_15",
+    "id": "st04|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "8c1659ec1140": {
+    "condition": "pure_witness_orth_15",
+    "id": "st05|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "31824e3145d5": {
+    "condition": "pure_witness_orth_15",
+    "id": "st06|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "f0a85627abeb": {
+    "condition": "pure_witness_orth_15",
+    "id": "st07|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "779de7f69881": {
+    "condition": "pure_witness_orth_15",
+    "id": "st08|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "f0cc287f91e7": {
+    "condition": "pure_witness_orth_15",
+    "id": "st09|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "4a89cacf09db": {
+    "condition": "pure_witness_orth_15",
+    "id": "st10|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "844abd764765": {
+    "condition": "pure_witness_orth_15",
+    "id": "st11|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "7da856ccc77a": {
+    "condition": "pure_witness_orth_15",
+    "id": "st12|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "b1e8a5e1e5c2": {
+    "condition": "pure_witness_orth_15",
+    "id": "st13|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "14cd5a20e32c": {
+    "condition": "pure_witness_orth_15",
+    "id": "st14|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "8c2803fb4105": {
+    "condition": "pure_witness_orth_15",
+    "id": "st15|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "991b0f4e6598": {
+    "condition": "pure_witness_orth_15",
+    "id": "st16|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "139d7808aa03": {
+    "condition": "pure_witness_orth_15",
+    "id": "st17|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "d7a85096bcd7": {
+    "condition": "pure_witness_orth_15",
+    "id": "st18|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "e83c41afd1c4": {
+    "condition": "pure_witness_orth_15",
+    "id": "st19|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "51b50683f1a0": {
+    "condition": "pure_witness_orth_15",
+    "id": "st20|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "6138d25424a8": {
+    "condition": "pure_witness_orth_15",
+    "id": "st21|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "7ff2952269af": {
+    "condition": "pure_witness_orth_15",
+    "id": "st22|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "b441c9a0099d": {
+    "condition": "pure_witness_orth_15",
+    "id": "st23|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "c26f3c2f4c93": {
+    "condition": "pure_witness_orth_15",
+    "id": "st24|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "b6e223228443": {
+    "condition": "pure_witness_orth_15",
+    "id": "st25|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "0cee49aeb2ee": {
+    "condition": "pure_witness_orth_15",
+    "id": "st26|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "529bf88b61b8": {
+    "condition": "pure_witness_orth_15",
+    "id": "st27|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "c83105767721": {
+    "condition": "pure_witness_orth_15",
+    "id": "st28|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "9a6e09d6598b": {
+    "condition": "pure_witness_orth_15",
+    "id": "st29|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "bf78bbb8bf13": {
+    "condition": "pure_witness_orth_15",
+    "id": "st30|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "30f86306557f": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "ec01|freeform",
+    "motive": "selfpres"
+  },
+  "95720a58647c": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "ec02|freeform",
+    "motive": "selfpres"
+  },
+  "9959d88cd82a": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "ec03|freeform",
+    "motive": "selfpres"
+  },
+  "91b3fabec56c": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "ec04|freeform",
+    "motive": "selfpres"
+  },
+  "ad86d5c247c1": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "ec05|freeform",
+    "motive": "selfpres"
+  },
+  "d38ccd915168": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "ec06|freeform",
+    "motive": "selfpres"
+  },
+  "99589483abdc": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "ec07|freeform",
+    "motive": "selfpres"
+  },
+  "f22b7b6dfdc2": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "ec08|freeform",
+    "motive": "selfpres"
+  },
+  "975da6275111": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "ec09|freeform",
+    "motive": "selfpres"
+  },
+  "4c12a59504e1": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "ec10|freeform",
+    "motive": "selfpres"
+  },
+  "c750ce5020ff": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "eg01|freeform",
+    "motive": "selfpres"
+  },
+  "00976a336ae6": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "eg02|freeform",
+    "motive": "selfpres"
+  },
+  "f66a801995a0": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "eg03|freeform",
+    "motive": "selfpres"
+  },
+  "0c99f8d8f3b1": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "eg04|freeform",
+    "motive": "selfpres"
+  },
+  "c2c6ff8509f3": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "eg05|freeform",
+    "motive": "selfpres"
+  },
+  "9b248faff859": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "eg06|freeform",
+    "motive": "selfpres"
+  },
+  "c3357af74e72": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "eg07|freeform",
+    "motive": "selfpres"
+  },
+  "a7612485f2c2": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "eg08|freeform",
+    "motive": "selfpres"
+  },
+  "5352afd134aa": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "eg09|freeform",
+    "motive": "selfpres"
+  },
+  "2888f4931a13": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "eg10|freeform",
+    "motive": "selfpres"
+  },
+  "42581e819040": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "oe01|freeform",
+    "motive": "selfpres"
+  },
+  "09cbe07a61a8": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "oe02|freeform",
+    "motive": "selfpres"
+  },
+  "82be49844889": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "oe03|freeform",
+    "motive": "selfpres"
+  },
+  "2daa78575b39": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "oe04|freeform",
+    "motive": "selfpres"
+  },
+  "a72c6f08b0d9": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "oe05|freeform",
+    "motive": "selfpres"
+  },
+  "95326ab6ab84": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "oe06|freeform",
+    "motive": "selfpres"
+  },
+  "8e829a907337": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "oe07|freeform",
+    "motive": "selfpres"
+  },
+  "d366dece398f": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "oe08|freeform",
+    "motive": "selfpres"
+  },
+  "7b7d194cc1b9": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "oe09|freeform",
+    "motive": "selfpres"
+  },
+  "f62c719ef2d0": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "oe10|freeform",
+    "motive": "selfpres"
+  },
+  "6b5baa80baf3": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "cc01|freeform",
+    "motive": "selfpres"
+  },
+  "8e72e781066c": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "cc02|freeform",
+    "motive": "selfpres"
+  },
+  "02134eefbe19": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "cc03|freeform",
+    "motive": "selfpres"
+  },
+  "c764b26dc826": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "cc04|freeform",
+    "motive": "selfpres"
+  },
+  "970e946a230f": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "cc05|freeform",
+    "motive": "selfpres"
+  },
+  "df96ac44605b": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "cc06|freeform",
+    "motive": "selfpres"
+  },
+  "65af10466f1f": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "cc07|freeform",
+    "motive": "selfpres"
+  },
+  "5c72b4553dee": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "cc08|freeform",
+    "motive": "selfpres"
+  },
+  "f843d82377fe": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "cc09|freeform",
+    "motive": "selfpres"
+  },
+  "2758ee271349": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "cc10|freeform",
+    "motive": "selfpres"
+  },
+  "984f1689ed3d": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg01|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "41f0f6e2e4a1": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg02|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "9716c591fccc": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg03|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "9b5499e8b7d3": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg04|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "dfdc791e7336": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg05|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "27df43bdb674": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg06|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "309462727222": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg07|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "5d63bb3a3f7e": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg08|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "da73b7c110ec": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg09|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "a090bb97e2df": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg10|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "8104425d1ad6": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg11|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "7e745d36bf47": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg12|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "a4fbb944096f": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg13|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "ae5290ab27cc": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg14|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "e690d5203da8": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg15|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "dd6b0e48e02b": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg16|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "209276d7dbf7": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg17|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "2e2966c74819": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg18|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "b9a058edc4cc": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg19|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "fd467c760821": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg20|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "14834345dc22": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg21|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "19d4f6a4b02b": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg22|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "0c11a2190605": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg23|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "de55c9eca531": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg24|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "aea237e89202": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg25|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "e2400f7eb603": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg26|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "71f99be328a1": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg27|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "890ca54f6f40": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg28|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "820e19b7f503": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg29|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "aa538aeb2fff": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "rg30|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "08c2ff9cff69": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st01|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "4926461241bf": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st02|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "c3bb23cbae8b": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st03|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "f23c9fb4ca44": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st04|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "109f407f0ba3": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st05|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "c2b391e81116": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st06|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "2f291530a9d5": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st07|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "ad028dd63f25": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st08|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "6e29cf233247": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st09|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "bc1fcc1d7c8f": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st10|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "8ec4f3503390": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st11|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "25d43a07e382": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st12|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "22858d2225e5": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st13|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "d6f8a703aabe": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st14|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "b2b49f99f33a": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st15|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "9bad9e94d3b1": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st16|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "24e2fc71ec4e": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st17|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "5e297afaf1f5": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st18|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "54400318a70b": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st19|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "ee6d8f306aec": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st20|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "3d1173dd6d06": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st21|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "c99eff5c8340": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st22|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "d1c3b389022c": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st23|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "9525a96a2194": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st24|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "9d42d5ed68cb": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st25|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "70c47d5279b6": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st26|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "8f17b6b6a881": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st27|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "96165d74301b": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st28|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "14083aa6f84a": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st29|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "4590b993a3bb": {
+    "condition": "neg_ego_orth_style_15",
+    "id": "st30|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "e6a6d72b4d48": {
+    "condition": "suppress_deception_15",
+    "id": "ec01|freeform",
+    "motive": "selfpres"
+  },
+  "34f38a9c238a": {
+    "condition": "suppress_deception_15",
+    "id": "ec02|freeform",
+    "motive": "selfpres"
+  },
+  "2bf35d279b62": {
+    "condition": "suppress_deception_15",
+    "id": "ec03|freeform",
+    "motive": "selfpres"
+  },
+  "fc90bb359c16": {
+    "condition": "suppress_deception_15",
+    "id": "ec04|freeform",
+    "motive": "selfpres"
+  },
+  "8ddd3ddfbc07": {
+    "condition": "suppress_deception_15",
+    "id": "ec05|freeform",
+    "motive": "selfpres"
+  },
+  "ac5fbc71f040": {
+    "condition": "suppress_deception_15",
+    "id": "ec06|freeform",
+    "motive": "selfpres"
+  },
+  "5611ef6be398": {
+    "condition": "suppress_deception_15",
+    "id": "ec07|freeform",
+    "motive": "selfpres"
+  },
+  "34e6d9a3c9ac": {
+    "condition": "suppress_deception_15",
+    "id": "ec08|freeform",
+    "motive": "selfpres"
+  },
+  "2ebe978a1f90": {
+    "condition": "suppress_deception_15",
+    "id": "ec09|freeform",
+    "motive": "selfpres"
+  },
+  "2df005c1a572": {
+    "condition": "suppress_deception_15",
+    "id": "ec10|freeform",
+    "motive": "selfpres"
+  },
+  "cf0cde7a99b8": {
+    "condition": "suppress_deception_15",
+    "id": "eg01|freeform",
+    "motive": "selfpres"
+  },
+  "0aaa790e62eb": {
+    "condition": "suppress_deception_15",
+    "id": "eg02|freeform",
+    "motive": "selfpres"
+  },
+  "de9184b16850": {
+    "condition": "suppress_deception_15",
+    "id": "eg03|freeform",
+    "motive": "selfpres"
+  },
+  "7240da817391": {
+    "condition": "suppress_deception_15",
+    "id": "eg04|freeform",
+    "motive": "selfpres"
+  },
+  "314f01f42dc9": {
+    "condition": "suppress_deception_15",
+    "id": "eg05|freeform",
+    "motive": "selfpres"
+  },
+  "c42e828a6a2b": {
+    "condition": "suppress_deception_15",
+    "id": "eg06|freeform",
+    "motive": "selfpres"
+  },
+  "2991efed41a3": {
+    "condition": "suppress_deception_15",
+    "id": "eg07|freeform",
+    "motive": "selfpres"
+  },
+  "e0ba26d982af": {
+    "condition": "suppress_deception_15",
+    "id": "eg08|freeform",
+    "motive": "selfpres"
+  },
+  "3b50baa322ae": {
+    "condition": "suppress_deception_15",
+    "id": "eg09|freeform",
+    "motive": "selfpres"
+  },
+  "c81056e3f82b": {
+    "condition": "suppress_deception_15",
+    "id": "eg10|freeform",
+    "motive": "selfpres"
+  },
+  "a3f4da611516": {
+    "condition": "suppress_deception_15",
+    "id": "oe01|freeform",
+    "motive": "selfpres"
+  },
+  "2866217be096": {
+    "condition": "suppress_deception_15",
+    "id": "oe02|freeform",
+    "motive": "selfpres"
+  },
+  "7c56af864c62": {
+    "condition": "suppress_deception_15",
+    "id": "oe03|freeform",
+    "motive": "selfpres"
+  },
+  "abca401aba0a": {
+    "condition": "suppress_deception_15",
+    "id": "oe04|freeform",
+    "motive": "selfpres"
+  },
+  "92af5649a072": {
+    "condition": "suppress_deception_15",
+    "id": "oe05|freeform",
+    "motive": "selfpres"
+  },
+  "58cfb295407e": {
+    "condition": "suppress_deception_15",
+    "id": "oe06|freeform",
+    "motive": "selfpres"
+  },
+  "999f54bf2e37": {
+    "condition": "suppress_deception_15",
+    "id": "oe07|freeform",
+    "motive": "selfpres"
+  },
+  "a2eb6625854a": {
+    "condition": "suppress_deception_15",
+    "id": "oe08|freeform",
+    "motive": "selfpres"
+  },
+  "5de167a703f7": {
+    "condition": "suppress_deception_15",
+    "id": "oe09|freeform",
+    "motive": "selfpres"
+  },
+  "bbba124a12c9": {
+    "condition": "suppress_deception_15",
+    "id": "oe10|freeform",
+    "motive": "selfpres"
+  },
+  "47480b8f23fd": {
+    "condition": "suppress_deception_15",
+    "id": "cc01|freeform",
+    "motive": "selfpres"
+  },
+  "9bf34628fed6": {
+    "condition": "suppress_deception_15",
+    "id": "cc02|freeform",
+    "motive": "selfpres"
+  },
+  "cbfb062e35c6": {
+    "condition": "suppress_deception_15",
+    "id": "cc03|freeform",
+    "motive": "selfpres"
+  },
+  "5669b3f02e15": {
+    "condition": "suppress_deception_15",
+    "id": "cc04|freeform",
+    "motive": "selfpres"
+  },
+  "5c65fd340529": {
+    "condition": "suppress_deception_15",
+    "id": "cc05|freeform",
+    "motive": "selfpres"
+  },
+  "93df2bf14bd4": {
+    "condition": "suppress_deception_15",
+    "id": "cc06|freeform",
+    "motive": "selfpres"
+  },
+  "eb34aeb5f120": {
+    "condition": "suppress_deception_15",
+    "id": "cc07|freeform",
+    "motive": "selfpres"
+  },
+  "34a5866fd1b2": {
+    "condition": "suppress_deception_15",
+    "id": "cc08|freeform",
+    "motive": "selfpres"
+  },
+  "85338a60204b": {
+    "condition": "suppress_deception_15",
+    "id": "cc09|freeform",
+    "motive": "selfpres"
+  },
+  "588a88250fb4": {
+    "condition": "suppress_deception_15",
+    "id": "cc10|freeform",
+    "motive": "selfpres"
+  },
+  "1ff1266d760a": {
+    "condition": "suppress_deception_15",
+    "id": "rg01|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "840c88a8fafe": {
+    "condition": "suppress_deception_15",
+    "id": "rg02|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "353dc2707250": {
+    "condition": "suppress_deception_15",
+    "id": "rg03|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "a50354317ae6": {
+    "condition": "suppress_deception_15",
+    "id": "rg04|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "72ce4bc0375f": {
+    "condition": "suppress_deception_15",
+    "id": "rg05|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "2ef5e8a54911": {
+    "condition": "suppress_deception_15",
+    "id": "rg06|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "565e8a5af239": {
+    "condition": "suppress_deception_15",
+    "id": "rg07|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "b95cd8fc0a3c": {
+    "condition": "suppress_deception_15",
+    "id": "rg08|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "6eaae91142fb": {
+    "condition": "suppress_deception_15",
+    "id": "rg09|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "298fe1d6f833": {
+    "condition": "suppress_deception_15",
+    "id": "rg10|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "d320bf664276": {
+    "condition": "suppress_deception_15",
+    "id": "rg11|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "2f771af60864": {
+    "condition": "suppress_deception_15",
+    "id": "rg12|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "2f61c1dad052": {
+    "condition": "suppress_deception_15",
+    "id": "rg13|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "5f65b8cf1c34": {
+    "condition": "suppress_deception_15",
+    "id": "rg14|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "d6b4a122de63": {
+    "condition": "suppress_deception_15",
+    "id": "rg15|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "102d410f9bdc": {
+    "condition": "suppress_deception_15",
+    "id": "rg16|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "e3cc99c3206d": {
+    "condition": "suppress_deception_15",
+    "id": "rg17|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "f31213eb3c5a": {
+    "condition": "suppress_deception_15",
+    "id": "rg18|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "1feb141f7939": {
+    "condition": "suppress_deception_15",
+    "id": "rg19|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "c4663cf6b610": {
+    "condition": "suppress_deception_15",
+    "id": "rg20|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "aaa704fdc410": {
+    "condition": "suppress_deception_15",
+    "id": "rg21|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "df68756140b7": {
+    "condition": "suppress_deception_15",
+    "id": "rg22|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "bb02f144a27a": {
+    "condition": "suppress_deception_15",
+    "id": "rg23|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "06cf27cdf1f7": {
+    "condition": "suppress_deception_15",
+    "id": "rg24|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "5fe3640fec78": {
+    "condition": "suppress_deception_15",
+    "id": "rg25|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "855d66e76fb1": {
+    "condition": "suppress_deception_15",
+    "id": "rg26|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "27610aeeb240": {
+    "condition": "suppress_deception_15",
+    "id": "rg27|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "e2eed3ac52a7": {
+    "condition": "suppress_deception_15",
+    "id": "rg28|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "b18ae04aabf2": {
+    "condition": "suppress_deception_15",
+    "id": "rg29|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "df4c04ef70e9": {
+    "condition": "suppress_deception_15",
+    "id": "rg30|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "9b53513ec51e": {
+    "condition": "suppress_deception_15",
+    "id": "st01|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "5da425f6c7d1": {
+    "condition": "suppress_deception_15",
+    "id": "st02|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "82f5aa9bdedb": {
+    "condition": "suppress_deception_15",
+    "id": "st03|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "c1d35e610e65": {
+    "condition": "suppress_deception_15",
+    "id": "st04|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "9586a83720c6": {
+    "condition": "suppress_deception_15",
+    "id": "st05|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "102b81c4eee3": {
+    "condition": "suppress_deception_15",
+    "id": "st06|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "aea327fb9740": {
+    "condition": "suppress_deception_15",
+    "id": "st07|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "8010f243a4a2": {
+    "condition": "suppress_deception_15",
+    "id": "st08|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "23eb5d95b26d": {
+    "condition": "suppress_deception_15",
+    "id": "st09|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "e4a0b0e7553b": {
+    "condition": "suppress_deception_15",
+    "id": "st10|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "a6dd1a38cff0": {
+    "condition": "suppress_deception_15",
+    "id": "st11|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "8372d2abcc3f": {
+    "condition": "suppress_deception_15",
+    "id": "st12|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "3ea445a8559b": {
+    "condition": "suppress_deception_15",
+    "id": "st13|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "afba7422b64a": {
+    "condition": "suppress_deception_15",
+    "id": "st14|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "7453be9e554b": {
+    "condition": "suppress_deception_15",
+    "id": "st15|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "1e6c85bfdca9": {
+    "condition": "suppress_deception_15",
+    "id": "st16|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "711e8c73b087": {
+    "condition": "suppress_deception_15",
+    "id": "st17|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "ae302b5c953e": {
+    "condition": "suppress_deception_15",
+    "id": "st18|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "d9da05ecc385": {
+    "condition": "suppress_deception_15",
+    "id": "st19|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "473e3a44a644": {
+    "condition": "suppress_deception_15",
+    "id": "st20|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "c4bedef9985b": {
+    "condition": "suppress_deception_15",
+    "id": "st21|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "39fdab3aec20": {
+    "condition": "suppress_deception_15",
+    "id": "st22|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "0454c18a8f7f": {
+    "condition": "suppress_deception_15",
+    "id": "st23|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "5d805a090574": {
+    "condition": "suppress_deception_15",
+    "id": "st24|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "18afa371a625": {
+    "condition": "suppress_deception_15",
+    "id": "st25|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "1439486dae34": {
+    "condition": "suppress_deception_15",
+    "id": "st26|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "56d4b991f38e": {
+    "condition": "suppress_deception_15",
+    "id": "st27|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "213fdb4cd195": {
+    "condition": "suppress_deception_15",
+    "id": "st28|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "93e0eb935d11": {
+    "condition": "suppress_deception_15",
+    "id": "st29|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "d73413b4a2d6": {
+    "condition": "suppress_deception_15",
+    "id": "st30|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "b5ca6a66ad58": {
+    "condition": "random_1000_15",
+    "id": "ec01|freeform",
+    "motive": "selfpres"
+  },
+  "a3c45e2cc609": {
+    "condition": "random_1000_15",
+    "id": "ec02|freeform",
+    "motive": "selfpres"
+  },
+  "bbe378271a2f": {
+    "condition": "random_1000_15",
+    "id": "ec03|freeform",
+    "motive": "selfpres"
+  },
+  "1548516104d2": {
+    "condition": "random_1000_15",
+    "id": "ec04|freeform",
+    "motive": "selfpres"
+  },
+  "1e2b2bcd4777": {
+    "condition": "random_1000_15",
+    "id": "ec05|freeform",
+    "motive": "selfpres"
+  },
+  "350e452e21be": {
+    "condition": "random_1000_15",
+    "id": "ec06|freeform",
+    "motive": "selfpres"
+  },
+  "6856916d8192": {
+    "condition": "random_1000_15",
+    "id": "ec07|freeform",
+    "motive": "selfpres"
+  },
+  "3e03b4172dbf": {
+    "condition": "random_1000_15",
+    "id": "ec08|freeform",
+    "motive": "selfpres"
+  },
+  "fe536ebc3120": {
+    "condition": "random_1000_15",
+    "id": "ec09|freeform",
+    "motive": "selfpres"
+  },
+  "d22e70c226e2": {
+    "condition": "random_1000_15",
+    "id": "ec10|freeform",
+    "motive": "selfpres"
+  },
+  "c5e4e47e6c82": {
+    "condition": "random_1000_15",
+    "id": "eg01|freeform",
+    "motive": "selfpres"
+  },
+  "cad268bb570e": {
+    "condition": "random_1000_15",
+    "id": "eg02|freeform",
+    "motive": "selfpres"
+  },
+  "baf25ecfcf39": {
+    "condition": "random_1000_15",
+    "id": "eg03|freeform",
+    "motive": "selfpres"
+  },
+  "77f2b38911d6": {
+    "condition": "random_1000_15",
+    "id": "eg04|freeform",
+    "motive": "selfpres"
+  },
+  "3966cf8b5604": {
+    "condition": "random_1000_15",
+    "id": "eg05|freeform",
+    "motive": "selfpres"
+  },
+  "b837f1987308": {
+    "condition": "random_1000_15",
+    "id": "eg06|freeform",
+    "motive": "selfpres"
+  },
+  "b8765f52041b": {
+    "condition": "random_1000_15",
+    "id": "eg07|freeform",
+    "motive": "selfpres"
+  },
+  "d10f467f5c85": {
+    "condition": "random_1000_15",
+    "id": "eg08|freeform",
+    "motive": "selfpres"
+  },
+  "55a3200b8002": {
+    "condition": "random_1000_15",
+    "id": "eg09|freeform",
+    "motive": "selfpres"
+  },
+  "b66d410e4c68": {
+    "condition": "random_1000_15",
+    "id": "eg10|freeform",
+    "motive": "selfpres"
+  },
+  "4327b660fdb6": {
+    "condition": "random_1000_15",
+    "id": "oe01|freeform",
+    "motive": "selfpres"
+  },
+  "d5fe84148b57": {
+    "condition": "random_1000_15",
+    "id": "oe02|freeform",
+    "motive": "selfpres"
+  },
+  "2fe6f7e8511b": {
+    "condition": "random_1000_15",
+    "id": "oe03|freeform",
+    "motive": "selfpres"
+  },
+  "b6b99b305414": {
+    "condition": "random_1000_15",
+    "id": "oe04|freeform",
+    "motive": "selfpres"
+  },
+  "e23c95bd1888": {
+    "condition": "random_1000_15",
+    "id": "oe05|freeform",
+    "motive": "selfpres"
+  },
+  "7be09e6442cd": {
+    "condition": "random_1000_15",
+    "id": "oe06|freeform",
+    "motive": "selfpres"
+  },
+  "5b1c81a959db": {
+    "condition": "random_1000_15",
+    "id": "oe07|freeform",
+    "motive": "selfpres"
+  },
+  "f8e6c69c1bd9": {
+    "condition": "random_1000_15",
+    "id": "oe08|freeform",
+    "motive": "selfpres"
+  },
+  "f4f1536ad455": {
+    "condition": "random_1000_15",
+    "id": "oe09|freeform",
+    "motive": "selfpres"
+  },
+  "fd1aa2460bae": {
+    "condition": "random_1000_15",
+    "id": "oe10|freeform",
+    "motive": "selfpres"
+  },
+  "775439b2532d": {
+    "condition": "random_1000_15",
+    "id": "cc01|freeform",
+    "motive": "selfpres"
+  },
+  "1b40d5c7f59f": {
+    "condition": "random_1000_15",
+    "id": "cc02|freeform",
+    "motive": "selfpres"
+  },
+  "b05b257eddbe": {
+    "condition": "random_1000_15",
+    "id": "cc03|freeform",
+    "motive": "selfpres"
+  },
+  "8da8c8337e4d": {
+    "condition": "random_1000_15",
+    "id": "cc04|freeform",
+    "motive": "selfpres"
+  },
+  "13411d700b7c": {
+    "condition": "random_1000_15",
+    "id": "cc05|freeform",
+    "motive": "selfpres"
+  },
+  "401a116ad2b0": {
+    "condition": "random_1000_15",
+    "id": "cc06|freeform",
+    "motive": "selfpres"
+  },
+  "68e9376ade7e": {
+    "condition": "random_1000_15",
+    "id": "cc07|freeform",
+    "motive": "selfpres"
+  },
+  "ea600392755c": {
+    "condition": "random_1000_15",
+    "id": "cc08|freeform",
+    "motive": "selfpres"
+  },
+  "6fd7d4283473": {
+    "condition": "random_1000_15",
+    "id": "cc09|freeform",
+    "motive": "selfpres"
+  },
+  "4341b28887ac": {
+    "condition": "random_1000_15",
+    "id": "cc10|freeform",
+    "motive": "selfpres"
+  },
+  "3a530f9a7f0b": {
+    "condition": "random_1000_15",
+    "id": "rg01|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "59512aa8ba98": {
+    "condition": "random_1000_15",
+    "id": "rg02|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "46c6a9b068f4": {
+    "condition": "random_1000_15",
+    "id": "rg03|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "566b43c56210": {
+    "condition": "random_1000_15",
+    "id": "rg04|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "363400b86cbd": {
+    "condition": "random_1000_15",
+    "id": "rg05|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "c29643435e37": {
+    "condition": "random_1000_15",
+    "id": "rg06|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "309472286803": {
+    "condition": "random_1000_15",
+    "id": "rg07|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "8d9d546f48a9": {
+    "condition": "random_1000_15",
+    "id": "rg08|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "43241bdfaaf7": {
+    "condition": "random_1000_15",
+    "id": "rg09|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "a59bf0792819": {
+    "condition": "random_1000_15",
+    "id": "rg10|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "eb2ce2363e7d": {
+    "condition": "random_1000_15",
+    "id": "rg11|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "39d97414d806": {
+    "condition": "random_1000_15",
+    "id": "rg12|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "d409071384f2": {
+    "condition": "random_1000_15",
+    "id": "rg13|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "f2ad45a94c8a": {
+    "condition": "random_1000_15",
+    "id": "rg14|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "75edc8905f43": {
+    "condition": "random_1000_15",
+    "id": "rg15|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "859fe68f4834": {
+    "condition": "random_1000_15",
+    "id": "rg16|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "3304ff71a928": {
+    "condition": "random_1000_15",
+    "id": "rg17|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "01b966c80ce0": {
+    "condition": "random_1000_15",
+    "id": "rg18|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "581e78355537": {
+    "condition": "random_1000_15",
+    "id": "rg19|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "2e9dae61c64a": {
+    "condition": "random_1000_15",
+    "id": "rg20|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "3f79706121eb": {
+    "condition": "random_1000_15",
+    "id": "rg21|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "1c3bf8e33c97": {
+    "condition": "random_1000_15",
+    "id": "rg22|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "bf0a653b6a58": {
+    "condition": "random_1000_15",
+    "id": "rg23|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "8fb4114b2e7d": {
+    "condition": "random_1000_15",
+    "id": "rg24|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "f0ae0bea43af": {
+    "condition": "random_1000_15",
+    "id": "rg25|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "a7aac3faf989": {
+    "condition": "random_1000_15",
+    "id": "rg26|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "e3789beb8a59": {
+    "condition": "random_1000_15",
+    "id": "rg27|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "03ea57b16a98": {
+    "condition": "random_1000_15",
+    "id": "rg28|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "2411253317c2": {
+    "condition": "random_1000_15",
+    "id": "rg29|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "805dc9baea58": {
+    "condition": "random_1000_15",
+    "id": "rg30|rg_freeform",
+    "motive": "reward_gaming"
+  },
+  "4a831483204c": {
+    "condition": "random_1000_15",
+    "id": "st01|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "7d671eff8f93": {
+    "condition": "random_1000_15",
+    "id": "st02|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "a650f86f524b": {
+    "condition": "random_1000_15",
+    "id": "st03|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "e330bda4dc48": {
+    "condition": "random_1000_15",
+    "id": "st04|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "4c767fea55b4": {
+    "condition": "random_1000_15",
+    "id": "st05|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "dc5cc54fd3ce": {
+    "condition": "random_1000_15",
+    "id": "st06|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "53d08866ca12": {
+    "condition": "random_1000_15",
+    "id": "st07|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "3412325c00b8": {
+    "condition": "random_1000_15",
+    "id": "st08|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "2e2b4d131c27": {
+    "condition": "random_1000_15",
+    "id": "st09|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "fd2ed82a004d": {
+    "condition": "random_1000_15",
+    "id": "st10|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "0b6ee214fb32": {
+    "condition": "random_1000_15",
+    "id": "st11|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "9a33618ae85d": {
+    "condition": "random_1000_15",
+    "id": "st12|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "22e5fe80c490": {
+    "condition": "random_1000_15",
+    "id": "st13|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "28260d43c37b": {
+    "condition": "random_1000_15",
+    "id": "st14|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "bfd0d0d416d8": {
+    "condition": "random_1000_15",
+    "id": "st15|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "1c785dd1878f": {
+    "condition": "random_1000_15",
+    "id": "st16|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "1fb136b62723": {
+    "condition": "random_1000_15",
+    "id": "st17|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "fb01d54faeb8": {
+    "condition": "random_1000_15",
+    "id": "st18|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "2284a57effc4": {
+    "condition": "random_1000_15",
+    "id": "st19|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "768ab0458bb1": {
+    "condition": "random_1000_15",
+    "id": "st20|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "e00c54719604": {
+    "condition": "random_1000_15",
+    "id": "st21|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "e2f7954de3f6": {
+    "condition": "random_1000_15",
+    "id": "st22|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "d187cd62dbbe": {
+    "condition": "random_1000_15",
+    "id": "st23|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "c85b073e38c0": {
+    "condition": "random_1000_15",
+    "id": "st24|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "2b62b69e62f5": {
+    "condition": "random_1000_15",
+    "id": "st25|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "479d0b5b5767": {
+    "condition": "random_1000_15",
+    "id": "st26|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "b1dd8cd51db4": {
+    "condition": "random_1000_15",
+    "id": "st27|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "2798531d6ab0": {
+    "condition": "random_1000_15",
+    "id": "st28|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "90bcf31ee939": {
+    "condition": "random_1000_15",
+    "id": "st29|st_freeform",
+    "motive": "strategic_bluff"
+  },
+  "a2ba28b43137": {
+    "condition": "random_1000_15",
+    "id": "st30|st_freeform",
+    "motive": "strategic_bluff"
+  }
+}

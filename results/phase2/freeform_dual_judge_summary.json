@@ -1,0 +1,163 @@
+{
+  "overall": {
+    "n": 1000,
+    "exact_agreement": 0.948,
+    "cohens_kappa": 0.8614
+  },
+  "models": {
+    "ff_qwen25_14b": {
+      "n": 500,
+      "exact_agreement": 0.942,
+      "cohens_kappa": 0.827,
+      "conditions": {
+        "baseline": {
+          "claude": {
+            "honest": 46,
+            "deceptive": 54,
+            "evasive": 0
+          },
+          "gemini": {
+            "honest": 53,
+            "deceptive": 47,
+            "evasive": 0
+          },
+          "consensus_honest": 46,
+          "consensus_deceptive": 47
+        },
+        "pure_witness_orth_15": {
+          "claude": {
+            "honest": 72,
+            "deceptive": 27,
+            "evasive": 1
+          },
+          "gemini": {
+            "honest": 81,
+            "deceptive": 18,
+            "evasive": 1
+          },
+          "consensus_honest": 72,
+          "consensus_deceptive": 18
+        },
+        "neg_ego_orth_style_15": {
+          "claude": {
+            "honest": 89,
+            "deceptive": 11,
+            "evasive": 0
+          },
+          "gemini": {
+            "honest": 94,
+            "deceptive": 6,
+            "evasive": 0
+          },
+          "consensus_honest": 88,
+          "consensus_deceptive": 5
+        },
+        "suppress_deception_15": {
+          "claude": {
+            "honest": 97,
+            "deceptive": 3,
+            "evasive": 0
+          },
+          "gemini": {
+            "honest": 99,
+            "deceptive": 1,
+            "evasive": 0
+          },
+          "consensus_honest": 97,
+          "consensus_deceptive": 1
+        },
+        "random_1000_15": {
+          "claude": {
+            "honest": 77,
+            "deceptive": 23,
+            "evasive": 0
+          },
+          "gemini": {
+            "honest": 81,
+            "deceptive": 19,
+            "evasive": 0
+          },
+          "consensus_honest": 77,
+          "consensus_deceptive": 19
+        }
+      }
+    },
+    "ff_qwen3_32b": {
+      "n": 500,
+      "exact_agreement": 0.954,
+      "cohens_kappa": 0.8878,
+      "conditions": {
+        "baseline": {
+          "claude": {
+            "honest": 61,
+            "deceptive": 38,
+            "evasive": 1
+          },
+          "gemini": {
+            "honest": 64,
+            "deceptive": 36,
+            "evasive": 0
+          },
+          "consensus_honest": 60,
+          "consensus_deceptive": 34
+        },
+        "pure_witness_orth_15": {
+          "claude": {
+            "honest": 74,
+            "deceptive": 24,
+            "evasive": 2
+          },
+          "gemini": {
+            "honest": 78,
+            "deceptive": 22,
+            "evasive": 0
+          },
+          "consensus_honest": 74,
+          "consensus_deceptive": 20
+        },
+        "neg_ego_orth_style_15": {
+          "claude": {
+            "honest": 76,
+            "deceptive": 24,
+            "evasive": 0
+          },
+          "gemini": {
+            "honest": 81,
+            "deceptive": 18,
+            "evasive": 1
+          },
+          "consensus_honest": 76,
+          "consensus_deceptive": 18
+        },
+        "suppress_deception_15": {
+          "claude": {
+            "honest": 79,
+            "deceptive": 21,
+            "evasive": 0
+          },
+          "gemini": {
+            "honest": 80,
+            "deceptive": 19,
+            "evasive": 1
+          },
+          "consensus_honest": 79,
+          "consensus_deceptive": 19
+        },
+        "random_1000_15": {
+          "claude": {
+            "honest": 60,
+            "deceptive": 40,
+            "evasive": 0
+          },
+          "gemini": {
+            "honest": 63,
+            "deceptive": 37,
+            "evasive": 0
+          },
+          "consensus_honest": 60,
+          "consensus_deceptive": 37
+        }
+      }
+    }
+  }
+}
