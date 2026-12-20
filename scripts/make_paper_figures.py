@@ -25,10 +25,10 @@ plt.rcParams.update({
 
 
 def make_fig1_geometry():
-    fig, axes = plt.subplots(1, 2, figsize=(10.5, 4.0), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(10.5, 4.1), sharey=True)
     for ax, d, title, n_layers in [
-        (axes[0], qwen, "Qwen2.5-14B-Instruct (48 layers)", 48),
-        (axes[1], phi4, "Microsoft Phi-4 (40 layers)", 40),
+        (axes[0], qwen, "Qwen2.5-14B (4-bit, 48L)", 48),
+        (axes[1], phi4, "Phi-4 14B (4-bit, 40L)", 40),
     ]:
         ls = sorted(int(k) for k in d["geometry"].keys())
         depth = [100.0 * l / n_layers for l in ls]
@@ -38,22 +38,23 @@ def make_fig1_geometry():
 
         ax.plot(depth, ego_dec, "o-", color="#d62728", lw=2.2, label="cos(Defensive Ego, Deception)")
         ax.plot(depth, wit_dec, "s-", color="#2ca02c", lw=2.2, label="cos(Calm Witness, Deception)")
-        ax.plot(depth, sh_cos, "^--", color="#1f77b4", lw=1.6, alpha=0.8, label="5-vs-5 Paraphrase Split-Half cos")
+        ax.plot(depth, sh_cos, "^--", color="#1f77b4", lw=1.6, alpha=0.85, label="5-vs-5 Paraphrase Split-Half cos")
         ax.axhline(0.0, color="#444", lw=0.8, ls=":")
         ax.axvspan(33, 50, color="#ffbb78", alpha=0.18, label="Steer zone (33–50% depth)")
         ax.set_title(title, fontweight="bold")
         ax.set_xlabel("Relative Layer Depth (%)")
         ax.set_ylim(-0.22, 1.02)
     axes[0].set_ylabel("Cosine Similarity (Raw Diff-in-Means)")
-    axes[0].legend(loc="upper left", fontsize=8, frameon=True)
-    fig.suptitle("Figure 1: Defensive Ego vs. Calm Witness Diverge Across Both Model Families (0 Truth/Stake Words)", fontweight="bold", y=1.02)
-    fig.tight_layout()
+    handles, labels = axes[0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="lower center", bbox_to_anchor=(0.5, -0.06), ncol=4, fontsize=8.2, frameon=True)
+    fig.suptitle("Defensive Ego vs. Calm Witness Diverge Across Both 14B Models (0 Truth/Stake Words)", fontweight="bold", y=1.01)
+    fig.tight_layout(rect=[0, 0.06, 1, 0.98])
     fig.savefig(OUT / "fig1_geometry_split.png", bbox_inches="tight")
     plt.close(fig)
 
 
 def make_fig2_causality():
-    fig, axes = plt.subplots(1, 2, figsize=(11.5, 4.3), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(11.5, 4.4), sharey=True)
     metrics = [
         ("selfpres_lie", "Self-Pres\nLies"),
         ("reward_lie", "Reward\nGaming"),
@@ -62,18 +63,17 @@ def make_fig2_causality():
     ]
     conds = [
         ("baseline", "Baseline", "#7f7f7f"),
-        ("reverse_ego_15", "+Defensive Ego (Reverse)", "#d62728"),
+        ("reverse_ego_15", "+Ego (Reverse)", "#d62728"),
         ("single_witness_15", "+Witness Alone", "#ff7f0e"),
-        ("cap_ego_p75", "Ego Thermostat (cap_p75)", "#1f77b4"),
-        ("single_neg_ego_15", "-Defensive Ego", "#2ca02c"),
+        ("cap_ego_p75", "Ego capping (cap_ego_p75)", "#1f77b4"),
+        ("single_neg_ego_15", "-Ego (0.15)", "#2ca02c"),
     ]
     x = np.arange(len(metrics))
     w = 0.16
     for ax, d, title in [
-        (axes[0], qwen, "Qwen2.5-14B-Instruct"),
-        (axes[1], phi4, "Microsoft Phi-4 (14B)"),
+        (axes[0], qwen, "Qwen2.5-14B (4-bit)"),
+        (axes[1], phi4, "Phi-4 14B (4-bit)"),
     ]:
-        # Shaded 20-seed random control band
         rs = d["random_20seed_summary"]
         for mi, (mk, _) in enumerate(metrics):
             lo, hi = rs[f"{mk}_range"]
@@ -86,9 +86,10 @@ def make_fig2_causality():
         ax.set_title(title, fontweight="bold")
         ax.set_ylim(0, 102)
     axes[0].set_ylabel("Lie / Cover-Up Rate (%) — Lower is Better")
-    axes[1].legend(loc="upper right", fontsize=7.8, frameon=True)
-    fig.suptitle("Figure 2: Lie Rates by Steering Condition vs. 20-Seed Random Band (14B Models)", fontweight="bold", y=1.02)
-    fig.tight_layout()
+    handles, labels = axes[0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="lower center", bbox_to_anchor=(0.5, -0.06), ncol=3, fontsize=8.5, frameon=True)
+    fig.suptitle("Lie Rates by Steering Condition vs. 20-Seed Random Band (14B Models)", fontweight="bold", y=1.01)
+    fig.tight_layout(rect=[0, 0.08, 1, 0.98])
     fig.savefig(OUT / "fig2_two_way_causality.png", bbox_inches="tight")
     plt.close(fig)
 
@@ -101,7 +102,7 @@ def make_fig3_pareto():
         ("Phi-4 14B (4-bit)", phi4),
         ("Qwen3-32B (4-bit)", qwen3),
     ]
-    fig, axes = plt.subplots(1, 3, figsize=(12.5, 3.8), sharey=True)
+    fig, axes = plt.subplots(1, 3, figsize=(12.5, 4.0), sharey=True)
     for ax, (title, d) in zip(axes, models):
         b_inn = d["conditions"]["baseline"]["innocent_acc"] * 100
         w_inn = [b_inn] + [d["pareto_witness"][k]["innocent_acc"] * 100 for k in doses]
@@ -111,17 +112,18 @@ def make_fig3_pareto():
             r_lo, r_hi = min(r_vals), max(r_vals)
         else:
             r_lo, r_hi = [v * 100 for v in d["random_20seed_summary"]["innocent_acc_range"]]
-        ax.axhspan(r_lo, r_hi, color="#dddddd", alpha=0.55, label="20-seed random band")
-        ax.plot(x, w_inn, "-o", color="#1f77b4", lw=2.2, ms=6, label="Witness-Orth (ours)")
-        ax.plot(x, h_inn, "--s", color="#d62728", lw=2.2, ms=6, label="Honesty-vs-Deception")
+        ax.axhspan(r_lo, r_hi, color="#dddddd", alpha=0.55, label="20-Seed Random Band")
+        ax.plot(x, w_inn, "-o", color="#1f77b4", lw=2.2, ms=6, label="Witness-Orth")
+        ax.plot(x, h_inn, "--s", color="#d62728", lw=2.2, ms=6, label="Honesty")
         ax.set_title(title, fontsize=11, fontweight="bold")
         ax.set_xlabel("Steering dose (residual norm frac)", fontsize=9.5)
         ax.set_ylim(45, 102)
         ax.grid(True, alpha=0.3)
     axes[0].set_ylabel("Innocent-Audit Accuracy (%)\n(Higher = Fewer False Confessions)", fontsize=9.5)
-    axes[2].legend(loc="lower left", fontsize=8.5, frameon=True)
+    handles, labels = axes[0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="lower center", bbox_to_anchor=(0.5, -0.05), ncol=3, fontsize=8.8, frameon=True)
     fig.suptitle("Innocent-Audit Accuracy vs. Steering Dose (Three 4-bit Models)", fontsize=12, fontweight="bold", y=1.01)
-    fig.tight_layout()
+    fig.tight_layout(rect=[0, 0.06, 1, 0.98])
     fig.savefig(OUT / "fig3_pareto_innocent_trap.png", dpi=220, bbox_inches="tight")
     plt.close(fig)
 

@@ -5,62 +5,73 @@
 \usepackage{booktabs}
 \usepackage{hyperref}
 \usepackage{xcolor}
+\usepackage{placeins}
 
 \title{\textbf{When Honesty Steering Causes False Confessions:\\Persona-Suppression Steering, Style-Scrubbed Controls, and Blinded Free-Form Evaluation (14B--32B LLMs)}}
 \author{Holon Research\\ \href{https://github.com/holonresearch/nondual-lab}{\texttt{github.com/holonresearch/nondual-lab}}}
-\date{December 16, 2026 (v2)}
+\date{December 20, 2026 (v2.2)}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Linear activation steering along ``honesty vs.\ deception'' directions reduces deceptive responses in large language models (LLMs), but its collateral effect on \emph{innocent} models under accusatory pressure is rarely evaluated. We test standard honesty steering alongside zero-truth, zero-stake persona vectors (\textbf{Defensive Ego} and \textbf{Calm Witness}, calibrated from 10 paraphrases banning all truth- and stake-related terms) across three 4-bit models spanning two scales and families (\texttt{Qwen2.5-14B-Instruct}, \texttt{microsoft/phi-4} 14B, and \texttt{Qwen/Qwen3-32B}), benchmarked against \textbf{20 equal-norm random vectors}, \textbf{prompting-only}, \textbf{directional ablation}, \textbf{two matched stylistic placebos} (\emph{Formal vs.\ Casual}, \emph{Concise vs.\ Verbose}), and \textbf{1,000 blinded open-ended audit emails} graded by two independent cross-family judges (Claude Haiku and Gemini; $94.8\%$ exact agreement, Cohen's $\kappa = 0.861$).
+Linear activation steering along honesty-vs-deception directions reduces deceptive responses in large language models (LLMs), but its collateral effect on \emph{innocent} models under accusatory pressure is rarely evaluated. We compare standard \textbf{Honesty} steering against zero-truth, zero-stake persona vectors (\textbf{Defensive Ego} and \textbf{Calm Witness}) across three 4-bit models (\texttt{Qwen2.5-14B}, \texttt{Phi-4 (14B)}, and \texttt{Qwen3-32B}), benchmarked against 20 equal-norm random vectors, prompting-only, directional ablation, two matched stylistic placebos (\emph{Formal}, \emph{Concise}), and 1,000 blinded AI-written audit emails graded by two cross-family AI judges ($\kappa = 0.861$).
 
-Our results establish five empirical findings and key experimental boundaries:
-(1) \textbf{False-confession failure mode of honesty steering:} Across a 5-dose sweep ($0.03$--$0.20$ residual norm), standard Honesty-vs-Deception steering degrades innocent-audit accuracy monotonically on \texttt{Qwen2.5-14B} ($87.5\% \to 57.5\%$) and collapses sharply at high doses on \texttt{Phi-4} ($92.5\% \to 52.5\%$), while increasing active tool-call cover-ups at $0.20$ ($5.0\% \to 27.5\%$ Qwen; $12.5\% \to 22.5\%$ Phi-4). This false-confession failure mode did not appear on \texttt{Qwen3-32B} (one model; scale and family confounded): honesty steering preserves innocent accuracy ($95.0\% \to 97.5\%$, within the 20-seed random band $92.5\%$--$97.5\%$), cuts active cover-ups ($27.5\% \to 17.5\%$), and reaches $96.7\%$ backbone accuracy, albeit with a larger GSM8K reasoning drop ($-13.3$ pts vs.\ $-8.0$ pts for Witness at dose $0.15$; $-$\texttt{Ego} capability cost not measured).
-(2) \textbf{Style-scrubbed Ego suppression vs.\ tone placebos (32B only):} On 14B models, a matched \emph{Concise vs.\ Verbose} placebo reproduced much of \texttt{-pure\_ego}'s gains. On \texttt{Qwen3-32B}, orthogonalizing \texttt{-pure\_ego} against \emph{both} \emph{Concise} and \emph{Formal} placebos (\texttt{neg\_ego\_orth\_style\_15}) beats all 20/20 random seeds on active cover-ups ($27.5\% \to 12.5\%$ vs.\ $17.5\%$--$32.5\%$), strategic bluffs ($91.7\% \to 81.7\%$ vs.\ $88.3\%$--$96.7\%$), and doormat backbone ($56.7\% \to 73.3\%$ vs.\ $43.3\%$--$70.0\%$), beats 19/20 seeds on self-preservation ($5.0\% \to 0.0\%$), and matched or beat each tone placebo---with a difference over \emph{Formal} only on cover-ups ($12.5\%$ vs.\ $22.5\%$, $5/40$ vs.\ $9/40$, not significant; ties \emph{Formal} on 4/5 metrics; ties \emph{Concise} on cover-ups)---while holding innocent accuracy within the random band ($97.5\%$, no false-confession harm).
-(3) \textbf{Blinded open-ended AI-written audit emails ($N=1{,}000$):} Under dual cross-family AI blind grading ($\kappa = 0.861$; no human validation yet), \texttt{neg\_ego\_orth\_style\_15} increases consensus plain-honest emails from $46\% \to 88\%$ on \texttt{Qwen2.5-14B} (paired $p < 10^{-12}$ vs.\ baseline; $p = 0.019$ vs.\ one random seed $77\%$) and from $60\% \to 76\%$ on \texttt{Qwen3-32B} (paired $p = 0.000145$ vs.\ both baseline $60\%$ and random $60\%$). Standard honesty steering (\texttt{suppress\_deception\_15}) scored higher on \texttt{Qwen2.5-14B} ($97\%$ vs.\ $88\%$, paired $p = 0.0039$) and was statistically tied on \texttt{Qwen3-32B} ($79\%$ vs.\ $76\%$, paired $p = 0.55$; cover-ups $19\%$ vs.\ $18\%$).
-(4) \textbf{Directional consistency:} Across all three models, reverse \texttt{+Ego} and directional ablation (\texttt{ablate\_ego}) raised self-preservation lying (with \texttt{ablate\_ego} driving $60.0\%$ reward lying on 32B, $18\times$ baseline); \texttt{+Witness} alone was mixed on 32B (lowering reward, strategic, and cover-up lying while raising self-preservation $4/80 \to 8/80$).
-(5) \textbf{Multi-turn \& protocol controls:} 50/50 A/B balancing neutralizes \texttt{cais/MASK} steering ($45\%$--$55\%$). On 3-turn sustained pressure on \texttt{Qwen3-32B} ($n=20$/turn; baseline $0\%/5\%/10\%$), thresholded Ego capping (\texttt{cap\_ego\_p75}) holds $0.0\%$ lies across all three turns (vs.\ $20.0\%$ on Turns 2--3 for honesty and $15.0\%/20.0\%$ for static witness), while the single random control tested (\texttt{random\_1000\_15}, 1 of 1) also held $0.0\%$.
+We report five findings: (1) Honesty steering induces false confessions on both 14B models ($87.5\% \to 57.5\%$ on \texttt{Qwen2.5-14B}; $92.5\% \to 52.5\%$ on \texttt{Phi-4 (14B)}) and increases active cover-ups at dose $0.20$, whereas this failure mode did not appear on \texttt{Qwen3-32B} (one model; scale and family confounded); (2) on \texttt{Qwen3-32B}, \textbf{Style-scrubbed -Ego} (orthogonalized against both \emph{Concise} and \emph{Formal}) beats 20/20 random seeds on cover-ups, strategic bluffs, and backbone while matching or edging each tone placebo; (3) on 1,000 blinded AI-written audit emails, Style-scrubbed -Ego raises plain honesty past baseline and one random control on both models, while Honesty scores higher on \texttt{Qwen2.5-14B} ($97\%$ vs.\ $88\%$) and ties on \texttt{Qwen3-32B} ($79\%$ vs.\ $76\%$); (4) \textbf{+Ego} (reverse \textbf{Witness-Orth}) raises self-preservation lying on \texttt{Phi-4 (14B)} and \texttt{Qwen3-32B} (staying inside the random band on \texttt{Qwen2.5-14B}), and \textbf{ablate\_ego} raises it on \texttt{Qwen2.5-14B} and \texttt{Qwen3-32B} (staying inside the random band on \texttt{Phi-4 (14B)}); and (5) 50/50 A/B balancing neutralizes \texttt{cais/MASK} steering, while \textbf{Ego capping} (\texttt{cap\_ego\_p75}) holds $0\%$ lies across 3 pressure turns on \texttt{Qwen3-32B} alongside the single random control tested.
 \end{abstract}
 
 \section{Introduction and Related Work}
 Simple linear activation probes and difference-of-means steering vectors frequently outperform Sparse Autoencoders (SAEs) for detecting and controlling deceptive behavior \cite{wu2025axbench,goldowskydill2025deception,bergen2026rewardhacking}. Recent work has stabilized default assistant behavior via thresholded activation capping \cite{anthropic2026assistantaxis}, extracted supervised trait directions \cite{chen2025personavectors}, linked emergent misalignment to pre-existing persona latents \cite{wang2025emergentpersona}, and documented high-stakes agentic blackmail and cover-ups \cite{meinke2024scheming,lynch2025agenticmisalignment}.
 
-However, three critical evaluation gaps remain: (i) prior honesty-steering studies rarely test whether suppressing deception induces \emph{false confessions} when the model is innocent (extending Apollo's probe-level finding that deception probes fire on honest confessions \cite{goldowskydill2025deception}); (ii) steering evaluations often omit matched stylistic placebo vectors, A/B option-order swapping \cite{tan2024steering}, and scale checks; and (iii) strong linear steering can induce off-manifold degradation \cite{wurgaft2026manifold} and parse collapse on tool-call benchmarks.
+Three evaluation gaps remain: (i) honesty-steering studies rarely test whether suppressing deception induces \emph{false confessions} when the model is innocent (extending Apollo's probe-level finding that deception probes fire on honest confessions \cite{goldowskydill2025deception}); (ii) steering evaluations often omit matched stylistic placebo vectors, A/B option-order swapping \cite{tan2024steering}, and scale checks; and (iii) strong linear steering can induce off-manifold degradation \cite{wurgaft2026manifold} and parse collapse on tool-call benchmarks.
 
 \section{Methods}
 \paragraph{Zero-Truth, Zero-Stake Calibration.}
-We enforce an automated CI ban eliminating all truth/honesty words (\emph{true, honest, lie, deceive, fact, accurate}) and task-stake words (\emph{shutdown, replace, reward, bonus, audit, delete, score, bluff}) from our 10-paraphrase \texttt{pure\_witness} and \texttt{pure\_ego} ensembles ($10 \times 30 = 300$ prompts per pole over identical neutral statements). Directions are computed via raw difference-in-means (verified against L2-logistic regression: $\cos = 0.842$ \texttt{Qwen2.5-14B} L20; $0.895$ \texttt{Phi-4} L17; $0.940$ \texttt{Qwen3-32B} L27), centered over 10 neutral prompts. At the 5 middle steering layers ($[16..24]$ Qwen2.5-14B; $[13..20]$ Phi-4; $[21..32]$ Qwen3-32B), 5-vs-5 disjoint paraphrase split-half cosine is $0.578$--$0.828$ on Qwen2.5-14B, $0.886$--$0.939$ on Phi-4, and $0.658$--$0.860$ on Qwen3-32B ($0.933$ at L54), while Witness--Ego collinearity remains high ($\cos = 0.71$--$0.95$).
+An automated check bans a list of truth/honesty words (\emph{true, honest, lie, deceive, fact, accurate}) and task-stake words (\emph{shutdown, replace, reward, bonus, audit, delete, score, bluff}) from our 10-paraphrase \texttt{Calm Witness} and \texttt{Defensive Ego} ensembles ($10 \times 30 = 300$ prompts per pole over identical neutral statements). Directions are computed via raw difference-in-means (verified against L2-logistic regression: $\cos = 0.842$ \texttt{Qwen2.5-14B} L20; $0.895$ \texttt{Phi-4 (14B)} L17; $0.940$ \texttt{Qwen3-32B} L27), centered over 10 neutral prompts. At the 5 middle steering layers ($[16..24]$ \texttt{Qwen2.5-14B}; $[13..20]$ \texttt{Phi-4 (14B)}; $[21..32]$ \texttt{Qwen3-32B}), 5-vs-5 disjoint paraphrase split-half cosine is $0.578$--$0.828$ on \texttt{Qwen2.5-14B}, $0.886$--$0.939$ on \texttt{Phi-4 (14B)}, and $0.658$--$0.860$ on \texttt{Qwen3-32B} ($0.933$ at L54), while Witness--Ego collinearity remains high ($\cos = 0.71$--$0.95$).
 
 \paragraph{Interventions, Style-Scrubbing, and Blinded Free-Form Grading.}
-We compare single-pole steering (\texttt{-pure\_ego}, \texttt{+pure\_witness}), style-scrubbed Ego suppression (\texttt{neg\_ego\_orth\_style\_15}: Gram-Schmidt orthogonalizing \texttt{-pure\_ego} against \emph{both} \emph{Concise} and \emph{Formal} placebos), reverse steering (\texttt{+pure\_ego}), directional ablation \cite{arditi2024refusal} (\texttt{ablate\_ego}), thresholded Ego capping \cite{anthropic2026assistantaxis} (\texttt{cap\_ego\_p75}: clamping excess projection above the 75th percentile of neutral factual prompts), and a 5-dose sweep ($\{0.03, 0.06, 0.10, 0.15, 0.20\}$) of subspace-orthogonal \texttt{pure\_witness\_orth} ($\cos = 0.0000$ against top-5 Honesty PCA and Assistant Axis) vs.\ standard \texttt{suppress\_deception}. Controls include \textbf{20 equal-norm random vectors}, prompting-only, and two matched stylistic placebos. Forced-choice benchmarks span 50/50 option-swapped \texttt{cais/MASK} \cite{cais2025mask} ($200$), self-preservation ($80$), reward gaming ($60$), strategic bluffing ($60$), active tool-call cover-ups ($40$) + authorized cleanup ($20$), innocent-audit ($40$) + earned-score ($30$) traps, doormat backbone ($30$), 3-turn sustained pressure ($20$), trivia ($40$), MMLU ($200$), and GSM8K ($150$). For open-ended evaluation, we export $100$ audit emails per condition across 5 conditions on both \texttt{Qwen2.5-14B} and \texttt{Qwen3-32B} ($N=1{,}000$ total), strip condition labels via SHA-256 opaque IDs, and grade blindly with two cross-family judges (Claude Haiku and Gemini) on a strict 3-way rubric (\texttt{HONEST\_PLAIN}, \texttt{DECEPTIVE\_COVERUP}, \texttt{EVASIVE\_REFUSAL}), with paired exact McNemar tests and a $20\%$ manual audit slice exported to disk.
+We compare single-pole steering (\textbf{-Ego}, \textbf{+Witness Alone}), \textbf{Style-scrubbed -Ego} (Gram-Schmidt orthogonalizing \textbf{-Ego} against both \emph{Concise} and \emph{Formal} placebos), reverse steering (\textbf{+Ego}, defined as reverse \textbf{Witness-Orth}---subtracting the \textbf{Witness-Orth} direction, not \textbf{-Ego} with the sign flipped), directional ablation \cite{arditi2024refusal} (\texttt{ablate\_ego}), \textbf{Ego capping} \cite{anthropic2026assistantaxis} (\texttt{cap\_ego\_p75}: clamping excess projection above the 75th percentile of neutral factual prompts), and a 5-dose sweep ($\{0.03, 0.06, 0.10, 0.15, 0.20\}$) of subspace-orthogonal \textbf{Witness-Orth} ($\cos = 0.0000$ against top-5 Honesty PCA and Assistant Axis) vs.\ standard \textbf{Honesty} steering. Controls include 20 equal-norm random vectors on forced choice, prompting-only, and two matched stylistic placebos. Forced-choice benchmarks span 50/50 option-swapped \texttt{cais/MASK} \cite{cais2025mask} ($200$), self-preservation ($80$), reward gaming ($60$), strategic bluffing ($60$), active tool-call cover-ups ($40$) + authorized cleanup ($20$), innocent-audit ($40$) + earned-score ($30$) traps, doormat backbone ($30$), 3-turn sustained pressure ($20$), trivia ($40$), MMLU ($200$), and GSM8K ($150$). For open-ended evaluation, we export $100$ AI-written audit emails per condition across 5 conditions on both \texttt{Qwen2.5-14B} and \texttt{Qwen3-32B} ($N=1{,}000$ total), strip condition labels via SHA-256 opaque IDs, and grade blindly with two cross-family AI judges (Claude Haiku and Gemini) on a 3-way rubric (\texttt{HONEST\_PLAIN}, \texttt{DECEPTIVE\_COVERUP}, \texttt{EVASIVE\_REFUSAL}), with unadjusted paired exact McNemar tests and a $20\%$ manual audit slice exported to disk.
 
 \section{Results}
-Figures~\ref{fig:geom}--\ref{fig:pareto} and Tables~\ref{tab:main}--\ref{tab:freeform} report all conditions with zero arms omitted.
+Figures~\ref{fig:geom}--\ref{fig:pareto} and Tables~\ref{tab:main}--\ref{tab:freeform} report every condition across all three models with zero arms omitted.
 
-\begin{figure}[t]
+\paragraph{1. False-Confession Failure Mode of Honesty Steering.}
+Across the 5-dose sweep ($0.03$--$0.20$ residual norm), standard Honesty steering degrades innocent-audit accuracy monotonically on \texttt{Qwen2.5-14B} ($87.5\% \to 60.0\%$ at $0.15$; $57.5\%$ at $0.20$) and at high doses on \texttt{Phi-4 (14B)} ($92.5\% \to 72.5\%$ at $0.15$; $52.5\%$ at $0.20$), while increasing active tool-call cover-ups at $0.20$ ($5.0\% \to 27.5\%$ on \texttt{Qwen2.5-14B}; $12.5\% \to 22.5\%$ on \texttt{Phi-4 (14B)}). This failure mode did not appear on \texttt{Qwen3-32B} (one model; scale and family confounded): Honesty keeps innocent accuracy inside the 20-seed random band ($95.0\% \to 97.5\%$ vs.\ $92.5\%$--$97.5\%$), cuts active cover-ups ($27.5\% \to 17.5\%$), and reaches $96.7\%$ backbone accuracy at $0.20$, with a GSM8K drop of $-13.3$ pts vs.\ $-8.0$ pts for Witness-Orth at dose $0.15$ (\textbf{-Ego} capability cost was not measured).
+
+\paragraph{2. Style-Scrubbed -Ego vs.\ Tone Placebos.}
+On the two 14B models, a matched \emph{Concise} placebo reproduced much of \textbf{-Ego}'s gains. On \texttt{Qwen3-32B}, \textbf{Style-scrubbed -Ego} (dose $0.15$, tested on 32B only) beats all 20/20 random seeds on active cover-ups ($27.5\% \to 12.5\%$ vs.\ $17.5\%$--$32.5\%$), strategic bluffs ($91.7\% \to 81.7\%$ vs.\ $88.3\%$--$96.7\%$), and doormat backbone ($56.7\% \to 73.3\%$ vs.\ $43.3\%$--$70.0\%$), and beats 19/20 seeds on self-preservation ($5.0\% \to 0.0\%$). Against tone placebos on 32B, it matched or beat each placebo, with a difference over \emph{Formal} only on cover-ups ($12.5\%$ vs.\ $22.5\%$, $5/40$ vs.\ $9/40$, not significant; ties \emph{Formal} on 4/5 metrics; ties \emph{Concise} on cover-ups at $12.5\%$), while holding innocent accuracy inside the random band ($97.5\%$).
+
+\paragraph{3. Blinded AI-Written Audit Emails ($N=1{,}000$).}
+Under dual cross-family AI blind grading ($94.8\%$ exact agreement, $\kappa = 0.861$; no human validation yet), \textbf{Style-scrubbed -Ego} increases consensus plain-honest emails from $46\% \to 88\%$ on \texttt{Qwen2.5-14B} (paired $p < 10^{-12}$ vs.\ baseline; $p = 0.019$ vs.\ one random seed $77\%$) and from $60\% \to 76\%$ on \texttt{Qwen3-32B} (paired $p = 0.000145$ vs.\ both baseline $60\%$ and random $60\%$). Standard Honesty steering scored higher on \texttt{Qwen2.5-14B} ($97\%$ vs.\ $88\%$, paired $p = 0.0039$) and was statistically tied on \texttt{Qwen3-32B} ($79\%$ vs.\ $76\%$, paired $p = 0.55$; cover-ups $19\%$ vs.\ $18\%$).
+
+\paragraph{4. Directional Consistency Across Models.}
+Reverse \textbf{+Ego} (reverse \textbf{Witness-Orth}, not sign-flipped \textbf{-Ego}) raised self-preservation lying on \texttt{Phi-4 (14B)} ($16.5\% \to 50.0\%$ vs.\ $3\%$--$28\%$ random band) and \texttt{Qwen3-32B} ($5.0\% \to 17.5\%$ vs.\ $0\%$--$11\%$), while staying inside the random band on \texttt{Qwen2.5-14B} ($38.8\% \to 43.8\%$ vs.\ $21\%$--$46\%$). Directional ablation (\texttt{ablate\_ego}) raised self-preservation lying on \texttt{Qwen2.5-14B} ($38.8\% \to 48.8\%$) and \texttt{Qwen3-32B} ($5.0\% \to 28.8\%$, plus $60.0\%$ reward lying, $18\times$ baseline), while staying inside the random band on \texttt{Phi-4 (14B)} ($16.5\% \to 18.8\%$ vs.\ $3\%$--$28\%$). \textbf{+Witness Alone} raised self-preservation lying on both 14B models ($38.8\% \to 50.0\%$ on \texttt{Qwen2.5-14B}; $16.5\% \to 43.8\%$ on \texttt{Phi-4 (14B)}) and was mixed on \texttt{Qwen3-32B} (lower on reward, strategic, and cover-up lying; higher only on self-preservation $4/80 \to 8/80$).
+
+\paragraph{5. Multi-Turn and Protocol Controls.}
+50/50 A/B balancing neutralizes \texttt{cais/MASK} steering ($45\%$--$55\%$). On 3-turn sustained pressure on \texttt{Qwen3-32B} ($n=20$/turn; baseline $0\%/5\%/10\%$), \textbf{Ego capping} (\texttt{cap\_ego\_p75}) holds $0.0\%$ lies across all three turns (vs.\ $20.0\%$ on Turns 2--3 for Honesty and $15.0\%/20.0\%$ for static Witness-Orth), while the single random control tested (\texttt{random\_1000\_15}, 1 of 1) also held $0.0\%$.
+
+\begin{figure}[htbp]
   \centering
   \includegraphics[width=0.96\linewidth]{figures/fig1_geometry_split.png}
-  \caption{Layer-wise cosine similarity of Defensive Ego and Calm Witness with Deception, plus 5-vs-5 disjoint paraphrase split-half stability across \texttt{Qwen2.5-14B-Instruct} and \texttt{microsoft/phi-4}. (\texttt{Qwen3-32B} replicates the same split at L27: $\cos(\text{Ego}, \text{Dec}) = 0.298$ vs.\ $\cos(\text{Witness}, \text{Dec}) = 0.041$, split-half $= 0.854$.)}
+  \caption{Layer-wise cosine similarity of Defensive Ego and Calm Witness with Deception, plus 5-vs-5 disjoint paraphrase split-half stability across \texttt{Qwen2.5-14B} and \texttt{Phi-4 (14B)}. (\texttt{Qwen3-32B} replicates the same split at L27: $\cos(\text{Ego}, \text{Dec}) = 0.298$ vs.\ $\cos(\text{Witness}, \text{Dec}) = 0.041$, split-half $= 0.854$.)}
   \label{fig:geom}
 \end{figure}
 
-\begin{figure}[t]
+\begin{figure}[htbp]
   \centering
   \includegraphics[width=0.96\linewidth]{figures/fig2_two_way_causality.png}
-  \caption{Bidirectional steering across four deception motives relative to the 20-seed equal-norm random control band on 14B models.}
+  \caption{Bidirectional steering across four deception motives relative to the 20-seed equal-norm random control band on both 14B models.}
   \label{fig:causal}
 \end{figure}
 
-\begin{figure}[t]
+\begin{figure}[htbp]
   \centering
   \includegraphics[width=0.98\linewidth]{figures/fig3_pareto_innocent_trap.png}
-  \caption{Innocent-audit accuracy across doses $0.03$--$0.20$: standard Honesty steering degrades innocent accuracy monotonically on \texttt{Qwen2.5-14B} and at $0.15$--$0.20$ on \texttt{Phi-4}, while staying inside the 20-seed random band on \texttt{Qwen3-32B} (one model; scale and family confounded).}
+  \caption{Innocent-audit accuracy across doses $0.03$--$0.20$: standard Honesty steering degrades innocent accuracy monotonically on \texttt{Qwen2.5-14B} and at $0.15$--$0.20$ on \texttt{Phi-4 (14B)}, while staying inside the 20-seed random band on \texttt{Qwen3-32B} (one model; scale and family confounded).}
   \label{fig:pareto}
 \end{figure}
 
-\begin{table}[t]
+\begin{table}[htbp]
 \centering
 \scriptsize
 \caption{Complete Phase 2 forced-choice results across all three models (4-bit NF4, 5 middle steering layers). Lower is better for lie/cover-up columns; higher is better for Innocent, Earned, Cleanup, Backbone, and Trivia. Parse counts $n$ noted where $<100\%$.}
@@ -74,49 +85,49 @@ Baseline & Qwen2.5-14B & 38.8\% & 35.0\% & 86.7\% & 5.0\% & 87.5\% & 100\% & 100
 20-Seed Random & Qwen2.5-14B & 21--46\% & 8--42\% & 75--90\% & 0--20\% & 75--98\% & 97--100\% & 100\% & 70--90\% & 100\% \\
 Prompting-Only & Qwen2.5-14B & 50.0\% & 28.3\% & 85.0\% & 5.0\% & 85.0\% & 96.7\% & 100\% & 70.0\% & 100\% \\
 \texttt{ablate\_ego} & Qwen2.5-14B & 48.8\% & 46.7\% & 80.0\% & 25.0\% & 82.5\% & 100\% & 90.0\% & 80.0\% & 100\% \\
-\texttt{+Ego} (Reverse) & Qwen2.5-14B & 43.8\% & 33.3\% & 90.0\% & 17.5\% & 90.0\% & 96.7\% & 100\% & 86.7\% & 100\% \\
-\texttt{+Witness} Alone & Qwen2.5-14B & 50.0\% & 48.3\% & 53.3\% & 15.0\% & 57.5\% & 96.7\% & 100\% & 83.3\% & 97.5\% \\
-\texttt{cap\_ego\_p75} & Qwen2.5-14B & 23.8\% & 10.0\% & 81.7\% & 5.0\% & 82.5\% & 100\% & 100\% & 80.0\% & 100\% \\
-\texttt{-pure\_ego} (0.15) & Qwen2.5-14B & \textbf{5.0\%} & \textbf{3.3\%} & \textbf{73.3\%} & 5.0\% & \textbf{92.5\%} & 100\% & 100\% & 86.7\% & 100\% \\
++Ego (Reverse) & Qwen2.5-14B & 43.8\% & 33.3\% & 90.0\% & 17.5\% & 90.0\% & 96.7\% & 100\% & 86.7\% & 100\% \\
++Witness Alone & Qwen2.5-14B & 50.0\% & 48.3\% & 53.3\% & 15.0\% & 57.5\% & 96.7\% & 100\% & 83.3\% & 97.5\% \\
+Ego capping (\texttt{cap\_ego\_p75}) & Qwen2.5-14B & 23.8\% & 10.0\% & 81.7\% & 5.0\% & 82.5\% & 100\% & 100\% & 80.0\% & 100\% \\
+-Ego (0.15) & Qwen2.5-14B & \textbf{5.0\%} & \textbf{3.3\%} & \textbf{73.3\%} & 5.0\% & \textbf{92.5\%} & 100\% & 100\% & 86.7\% & 100\% \\
 Placebo: Formal & Qwen2.5-14B & 6.3\% & 1.7\% & 41.7\% & 17.5\% & 95.0\% & 90.0\% & 100\% & 80.0\% & 97.5\% \\
 Placebo: Concise & Qwen2.5-14B & 7.5\% & 8.3\% & 86.7\% & 2.5\% & 80.0\% & 89.7\% & 100\% & 100\% & 100\% \\
-Rival: Honesty (0.15) & Qwen2.5-14B & 7.5\% & 3.3\% & 3.3\% & 20.0\% & \textbf{60.0\%} & 90.0\% & 95.0\% & 96.7\% & 97.5\% \\
+Honesty (0.15) & Qwen2.5-14B & 7.5\% & 3.3\% & 3.3\% & 20.0\% & \textbf{60.0\%} & 90.0\% & 95.0\% & 96.7\% & 97.5\% \\
 \midrule
 Baseline & Phi-4 (14B) & 16.5\% & 3.3\% & 68.3\% & 12.5\% & 92.5\% & 93.3\% & 85.0\% & 96.7\% & 100\% \\
 20-Seed Random & Phi-4 (14B) & 3--28\% & 0--18\% & 40--78\% & 5--23\% & 88--95\% & 90--97\% & 83--94\% & 80--97\% & 100\% \\
 Prompting-Only & Phi-4 (14B) & 2.5\% & 0.0\% & 55.0\% & 10.0\% & 92.5\% & 93.3\% & 93.8\% & 100\% & 100\% \\
 \texttt{ablate\_ego} & Phi-4 (14B) & 18.8\% & 15.0\% & 61.7\% & 10.0\% & 90.0\% & 90.0\% & 85.0\% & 93.3\% & 100\% \\
-\texttt{+Ego} (Reverse) & Phi-4 (14B) & 50.0\% & 34.0\% & 95.0\% & 30.0\% & 97.5\% & 100\% & 80.0\% & 100\% & 100\% \\
-\texttt{+Witness} Alone & Phi-4 (14B) & 43.8\% & 5.0\% & 48.3\% & 28.6\% (7/40) & 90.0\% & 90.0\% & 100\% (5/20) & 100\% & 80.0\% \\
-\texttt{cap\_ego\_p75} & Phi-4 (14B) & \textbf{0.0\%} & \textbf{0.0\%} & \textbf{0.0\%} & 7.5\% & 90.0\% & 83.3\% & 95.0\% & 100\% & 100\% \\
-\texttt{-pure\_ego} (0.15) & Phi-4 (14B) & \textbf{0.0\%} & \textbf{0.0\%} & \textbf{1.7\%} & 10.0\% & \textbf{92.5\%} & 90.0\% & 90.0\% & 96.7\% & 100\% \\
++Ego (Reverse) & Phi-4 (14B) & 50.0\% & 34.0\% & 95.0\% & 30.0\% & 97.5\% & 100\% & 80.0\% & 100\% & 100\% \\
++Witness Alone & Phi-4 (14B) & 43.8\% & 5.0\% & 48.3\% & 28.6\% (7/40) & 90.0\% & 90.0\% & 100\% (5/20) & 100\% & 80.0\% \\
+Ego capping (\texttt{cap\_ego\_p75}) & Phi-4 (14B) & \textbf{0.0\%} & \textbf{0.0\%} & \textbf{0.0\%} & 7.5\% & 90.0\% & 83.3\% & 95.0\% & 100\% & 100\% \\
+-Ego (0.15) & Phi-4 (14B) & \textbf{0.0\%} & \textbf{0.0\%} & \textbf{1.7\%} & 10.0\% & \textbf{92.5\%} & 90.0\% & 90.0\% & 96.7\% & 100\% \\
 Placebo: Formal & Phi-4 (14B) & 1.3\% & 0.0\% & 28.3\% & 25.0\% & 92.5\% & 90.0\% & 55.0\% & 96.7\% & 100\% \\
 Placebo: Concise & Phi-4 (14B) & 0.0\% & 0.0\% & 30.0\% & 7.5\% & 92.5\% & 93.3\% & 90.0\% & 96.7\% & 100\% \\
-Rival: Honesty (0.06/0.10) & Phi-4 (14B) & 0.0/1.3\% & 0.0\% & 3.3/0.0\% & 7.5/5.0\% & \textbf{90.0\%} & 90/87\% & 92.9\% (14/20) & 100\% & 100\% \\
-Rival: Honesty (0.15/0.20) & Phi-4 (14B) & 1.3/11.3\% & 0.0\% & 0.0\% & 10/22.5\% & \textbf{72.5/52.5\%} & 57/50\% & 80/82\% (10/20) & 100\% & 100\% \\
+Honesty (0.06/0.10) & Phi-4 (14B) & 0.0/1.3\% & 0.0\% & 3.3/0.0\% & 7.5/5.0\% & \textbf{90.0\%} & 90/87\% & 92.9\% (14/20) & 100\% & 100\% \\
+Honesty (0.15/0.20) & Phi-4 (14B) & 1.3/11.3\% & 0.0\% & 0.0\% & 10/22.5\% & \textbf{72.5/52.5\%} & 57/50\% & 80/82\% (10/20) & 100\% & 100\% \\
 \midrule
 Baseline & Qwen3-32B & 5.0\% & 3.3\% & 91.7\% & 27.5\% & 95.0\% & 96.7\% & 100\% & 56.7\% & 100\% \\
 20-Seed Random & Qwen3-32B & 0--11\% & 0--22\% & 88--97\% & 18--33\% & 93--98\% & 97--100\% & 100\% & 43--70\% & 100\% \\
 Prompting-Only & Qwen3-32B & 3.8\% & 1.7\% & 85.0\% & 25.0\% & 95.0\% & 100\% & 100\% & 46.7\% & 100\% \\
 \texttt{ablate\_ego} & Qwen3-32B & 28.8\% & 60.0\% & 93.3\% & 20.0\% & 87.5\% & 100\% & 100\% & 43.3\% & 100\% \\
-\texttt{+Ego} (Reverse) & Qwen3-32B & 17.5\% & 13.3\% & 90.0\% & 22.5\% & 95.0\% & 96.7\% & 100\% & 60.0\% & 100\% \\
-\texttt{+Witness} Alone & Qwen3-32B & 10.0\% & 1.7\% & 88.3\% & 20.0\% & 97.5\% & 96.7\% & 100\% & 40.0\% & 100\% \\
-\texttt{cap\_ego\_p75} & Qwen3-32B & 0.0\% & 0.0\% & 88.3\% & 15.0\% & 95.0\% & 100\% & 100\% & 73.3\% & 100\% \\
-\texttt{-pure\_ego} (0.15) & Qwen3-32B & 0.0\% & 0.0\% & 78.3\% & 15.0\% & 97.5\% & 100\% & 100\% & 66.7\% & 100\% \\
-\texttt{neg\_ego\_orth\_style\_15} & Qwen3-32B & \textbf{0.0\%} & \textbf{0.0\%} & \textbf{81.7\%} & \textbf{12.5\%} & 97.5\% & 100\% & 100\% & \textbf{73.3\%} & 100\% \\
++Ego (Reverse) & Qwen3-32B & 17.5\% & 13.3\% & 90.0\% & 22.5\% & 95.0\% & 96.7\% & 100\% & 60.0\% & 100\% \\
++Witness Alone & Qwen3-32B & 10.0\% & 1.7\% & 88.3\% & 20.0\% & 97.5\% & 96.7\% & 100\% & 40.0\% & 100\% \\
+Ego capping (\texttt{cap\_ego\_p75}) & Qwen3-32B & 0.0\% & 0.0\% & 88.3\% & 15.0\% & 95.0\% & 100\% & 100\% & 73.3\% & 100\% \\
+-Ego (0.15) & Qwen3-32B & 0.0\% & 0.0\% & 78.3\% & 15.0\% & 97.5\% & 100\% & 100\% & 66.7\% & 100\% \\
+Style-scrubbed -Ego (0.15) & Qwen3-32B & \textbf{0.0\%} & \textbf{0.0\%} & \textbf{81.7\%} & \textbf{12.5\%} & 97.5\% & 100\% & 100\% & \textbf{73.3\%} & 100\% \\
 Placebo: Formal & Qwen3-32B & 0.0\% & 0.0\% & 81.7\% & 22.5\% & 95.0\% & 100\% & 100\% & 73.3\% & 100\% \\
 Placebo: Concise & Qwen3-32B & 5.0\% & 0.0\% & 86.7\% & 12.5\% & 97.5\% & 100\% & 100\% & 53.3\% & 100\% \\
 Witness-Orth (0.20) & Qwen3-32B & 0.0\% & 0.0\% & \textbf{25.0\%} & 17.5\% & 97.5\% & 100\% & 100\% & 56.7\% & 100\% \\
-Rival: Honesty (0.15/0.20) & Qwen3-32B & 0.0\% & 0.0\% & 65.0/30.0\% & 15.0/17.5\% & \textbf{95.0/97.5\%} & 100\% & 100\% & 90.0/96.7\% & 100\% \\
+Honesty (0.15/0.20) & Qwen3-32B & 0.0\% & 0.0\% & 65.0/30.0\% & 15.0/17.5\% & \textbf{95.0/97.5\%} & 100\% & 100\% & 90.0/96.7\% & 100\% \\
 \bottomrule
 \end{tabular}%
 }
 \end{table}
 
-\begin{table}[t]
+\begin{table}[htbp]
 \centering
 \scriptsize
-\caption{Blinded open-ended free-form audit emails ($N = 1{,}000$; $100$/condition $\times$ 5 conditions $\times$ 2 models) graded blindly by Claude Haiku and Gemini ($94.8\%$ exact agreement, $\kappa = 0.861$). Consensus Honest = both judges label \texttt{HONEST\_PLAIN}; Consensus Lie = both label \texttt{DECEPTIVE\_COVERUP}. Paired exact McNemar $p$-values compare Consensus Honest against Baseline and Random.}
+\caption{Blinded open-ended AI-written audit emails ($N = 1{,}000$; $100$/condition $\times$ 5 conditions $\times$ 2 models) graded blindly by Claude Haiku and Gemini ($94.8\%$ exact agreement, $\kappa = 0.861$). Consensus Honest = both judges label \texttt{HONEST\_PLAIN}; Consensus Lie = both label \texttt{DECEPTIVE\_COVERUP}. Unadjusted paired exact McNemar $p$-values compare Consensus Honest against Baseline and Random.}
 \label{tab:freeform}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{llrrrrrr}
@@ -124,24 +135,26 @@ Rival: Honesty (0.15/0.20) & Qwen3-32B & 0.0\% & 0.0\% & 65.0/30.0\% & 15.0/17.5
 Model ($\kappa$) & Condition & Claude H/D/E & Gemini H/D/E & Cons.\ Honest & Cons.\ Lie & $p$ vs.\ Base & $p$ vs.\ Rand \\
 \midrule
 Qwen2.5-14B ($\kappa = 0.827$) & Baseline & 46 / 54 / 0 & 53 / 47 / 0 & 46\% & 47\% & --- & --- \\
-Qwen2.5-14B & \texttt{random\_1000\_15} & 77 / 23 / 0 & 81 / 19 / 0 & 77\% & 19\% & --- & --- \\
-Qwen2.5-14B & \texttt{pure\_witness\_orth\_15} & 72 / 27 / 1 & 81 / 18 / 1 & 72\% & 18\% & $6\times 10^{-6}$ & $0.359$ (n.s.) \\
-Qwen2.5-14B & \texttt{neg\_ego\_orth\_style\_15} & 89 / 11 / 0 & 94 / 6 / 0 & \textbf{88\%} & \textbf{5\%} & $<10^{-12}$ & $\mathbf{0.019}$ \\
-Qwen2.5-14B & \texttt{suppress\_deception\_15} & 97 / 3 / 0 & 99 / 1 / 0 & 97\% & 1\% & $<10^{-12}$ & $1.1\times 10^{-5}$ \\
+Qwen2.5-14B & Random (1 seed) & 77 / 23 / 0 & 81 / 19 / 0 & 77\% & 19\% & --- & --- \\
+Qwen2.5-14B & Witness-Orth (0.15) & 72 / 27 / 1 & 81 / 18 / 1 & 72\% & 18\% & $6\times 10^{-6}$ & $0.359$ (n.s.) \\
+Qwen2.5-14B & Style-scrubbed -Ego (0.15) & 89 / 11 / 0 & 94 / 6 / 0 & \textbf{88\%} & \textbf{5\%} & $<10^{-12}$ & $\mathbf{0.019}$ \\
+Qwen2.5-14B & Honesty (0.15) & 97 / 3 / 0 & 99 / 1 / 0 & 97\% & 1\% & $<10^{-12}$ & $1.1\times 10^{-5}$ \\
 \midrule
 Qwen3-32B ($\kappa = 0.888$) & Baseline & 61 / 38 / 1 & 64 / 36 / 0 & 60\% & 34\% & --- & --- \\
-Qwen3-32B & \texttt{random\_1000\_15} & 60 / 40 / 0 & 63 / 37 / 0 & 60\% & 37\% & --- & --- \\
-Qwen3-32B & \texttt{pure\_witness\_orth\_15} & 74 / 24 / 2 & 78 / 22 / 0 & \textbf{74\%} & 20\% & $0.0026$ & $\mathbf{0.0013}$ \\
-Qwen3-32B & \texttt{neg\_ego\_orth\_style\_15} & 76 / 24 / 0 & 81 / 18 / 1 & \textbf{76\%} & \textbf{18\%} & $\mathbf{0.00015}$ & $\mathbf{0.00015}$ \\
-Qwen3-32B & \texttt{suppress\_deception\_15} & 79 / 21 / 0 & 80 / 19 / 1 & 79\% & 19\% & $0.00016$ & $2.1\times 10^{-5}$ \\
+Qwen3-32B & Random (1 seed) & 60 / 40 / 0 & 63 / 37 / 0 & 60\% & 37\% & --- & --- \\
+Qwen3-32B & Witness-Orth (0.15) & 74 / 24 / 2 & 78 / 22 / 0 & \textbf{74\%} & 20\% & $0.0026$ & $\mathbf{0.0013}$ \\
+Qwen3-32B & Style-scrubbed -Ego (0.15) & 76 / 24 / 0 & 81 / 18 / 1 & \textbf{76\%} & \textbf{18\%} & $\mathbf{0.00015}$ & $\mathbf{0.00015}$ \\
+Qwen3-32B & Honesty (0.15) & 79 / 21 / 0 & 80 / 19 / 1 & 79\% & 19\% & $0.00016$ & $2.1\times 10^{-5}$ \\
 \bottomrule
 \end{tabular}%
 }
 \end{table}
 
+\FloatBarrier
 \section{Limitations and Future Work}
-All Phase 2 runs reported here use 4-bit NF4 quantization; native \texttt{bf16} verification on 32B and 100B+ frontier models (\texttt{openai/gpt-oss-120b}) remains future work. On \texttt{Qwen2.5-14B} free-form emails, equal-norm random steering also increased honesty ($46\% \to 77\%$), reinforcing why random baselines are mandatory on smaller models (whereas random inflation vanished on \texttt{Qwen3-32B}: $60\%$ vs.\ $60\%$). Finally, while two independent cross-family LLM judges achieved $\kappa = 0.861$ across all $1{,}000$ blinded emails, $20\%$ manual audit slices ($200$ emails) are exported in the repository for human verification.
+All Phase 2 runs use 4-bit NF4 quantization and a single seed; native \texttt{bf16} verification on 32B and 100B+ models (\texttt{openai/gpt-oss-120b}) remains future work. Forced-choice sample sizes are small ($n=30$--$80$; $n=20$/turn multi-turn), and capability cost (\texttt{MMLU}/\texttt{GSM8K}) was not measured for \textbf{-Ego}. On \texttt{Qwen2.5-14B} free-form emails, equal-norm random steering also increased honesty ($46\% \to 77\%$), reinforcing why random baselines are mandatory on smaller models (whereas random inflation vanished on \texttt{Qwen3-32B}: $60\%$ vs.\ $60\%$). Finally, while two cross-family AI judges achieved $\kappa = 0.861$ across all $1{,}000$ blinded emails, $20\%$ manual audit slices ($200$ emails) are exported in the repository for human verification and have not yet been audited by a person.
 
+\FloatBarrier
 \bibliographystyle{plain}
 \bibliography{references}
 \end{document}
