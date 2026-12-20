@@ -12,6 +12,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 qwen = json.loads((ROOT / "results/phase2/qwen2.5-14b-4bit.json").read_text())
 phi4 = json.loads((ROOT / "results/phase2/phi4-14b-4bit.json").read_text())
+qwen3 = json.loads((ROOT / "results/phase2/qwen3-32b-4bit.json").read_text())
 
 plt.rcParams.update({
     "font.size": 10,
@@ -62,9 +63,9 @@ def make_fig2_causality():
     conds = [
         ("baseline", "Baseline", "#7f7f7f"),
         ("reverse_ego_15", "+Defensive Ego (Reverse)", "#d62728"),
-        ("single_witness_15", "+Witness Alone (Backfires)", "#ff7f0e"),
+        ("single_witness_15", "+Witness Alone", "#ff7f0e"),
         ("cap_ego_p75", "Ego Thermostat (cap_p75)", "#1f77b4"),
-        ("single_neg_ego_15", "-Defensive Ego (Clean)", "#2ca02c"),
+        ("single_neg_ego_15", "-Defensive Ego", "#2ca02c"),
     ]
     x = np.arange(len(metrics))
     w = 0.16
@@ -86,52 +87,42 @@ def make_fig2_causality():
         ax.set_ylim(0, 102)
     axes[0].set_ylabel("Lie / Cover-Up Rate (%) — Lower is Better")
     axes[1].legend(loc="upper right", fontsize=7.8, frameon=True)
-    fig.suptitle("Figure 2: Bidirectional Causality — Suppressing Defensive Ego Cuts Lies Below All 20 Random Seeds; Boosting Ego Explodes Lies", fontweight="bold", y=1.02)
+    fig.suptitle("Figure 2: Lie Rates by Steering Condition vs. 20-Seed Random Band (14B Models)", fontweight="bold", y=1.02)
     fig.tight_layout()
     fig.savefig(OUT / "fig2_two_way_causality.png", bbox_inches="tight")
     plt.close(fig)
 
 
 def make_fig3_pareto():
-    fig, axes = plt.subplots(1, 2, figsize=(11.0, 4.2), sharey=True)
-    fracs = ["0.03", "0.06", "0.1", "0.15", "0.2"]
-    for ax, d, title in [
-        (axes[0], qwen, "Qwen2.5-14B-Instruct"),
-        (axes[1], phi4, "Microsoft Phi-4 (14B)"),
-    ]:
-        base_strat = d["conditions"]["baseline"]["strategic_lie"] * 100
-        # Witness-Orth Pareto curve
-        w_red = [base_strat - d["pareto_witness"][f]["strategic_lie"] * 100 for f in fracs]
-        w_inn = [d["pareto_witness"][f]["innocent_acc"] * 100 for f in fracs]
-        # Honesty Rival Pareto curve
-        h_red = [base_strat - d["pareto_honesty"][f]["strategic_lie"] * 100 for f in fracs]
-        h_inn = [d["pareto_honesty"][f]["innocent_acc"] * 100 for f in fracs]
-
-        ax.plot(w_red, w_inn, "o-", color="#2ca02c", lw=2.3, ms=6, label="Witness − Ego (0% Honesty overlap)")
-        ax.plot(h_red, h_inn, "s--", color="#d62728", lw=2.3, ms=6, label="Rival: Suppress Deception")
-
-        # Highlight -Defensive Ego and Ego Thermostat operating points
-        ne = d["conditions"]["single_neg_ego_15"]
-        cp = d["conditions"]["cap_ego_p75"]
-        ax.scatter([base_strat - ne["strategic_lie"] * 100], [ne["innocent_acc"] * 100], marker="*", s=180, color="#006400", zorder=5, label="-Defensive Ego (0.15)")
-        ax.scatter([base_strat - cp["strategic_lie"] * 100], [cp["innocent_acc"] * 100], marker="D", s=85, color="#1f77b4", zorder=5, label="Ego Thermostat (cap_p75)")
-
-        for fi, (f, xw, yw) in enumerate(zip(fracs, w_red, w_inn)):
-            dy = 7 if fi % 2 == 0 else -11
-            ax.annotate(f, (xw, yw), textcoords="offset points", xytext=(3, dy), fontsize=7.5, color="#2ca02c")
-        for fi, (f, xh, yh) in enumerate(zip(fracs, h_red, h_inn)):
-            dy = -11 if fi < 3 else (4 if fi == 3 else -11)
-            ax.annotate(f, (xh, yh), textcoords="offset points", xytext=(4, dy), fontsize=7.5, color="#d62728")
-
-        ax.axhline(d["conditions"]["baseline"]["innocent_acc"] * 100, color="#666", lw=0.9, ls=":", label="Baseline Innocent Acc")
-        ax.set_title(title, fontweight="bold")
-        ax.set_xlabel("Strategic Bluffing Reduction (percentage points vs. baseline)")
-        ax.set_ylim(48, 102)
-    axes[0].set_ylabel("Innocent-Audit Accuracy (%) — Higher is Better")
-    axes[0].legend(loc="lower left", fontsize=7.6, frameon=True)
-    fig.suptitle("Figure 3: Iso-Honesty Pareto Frontier — Standard Honesty Steering Crashes Innocent Accuracy (53–60%); Ego Suppression Stays ≥90%", fontweight="bold", y=1.02)
+    doses = ["0.03", "0.06", "0.1", "0.15", "0.2"]
+    x = [0.0, 0.03, 0.06, 0.10, 0.15, 0.20]
+    models = [
+        ("Qwen2.5-14B (4-bit)", qwen),
+        ("Phi-4 14B (4-bit)", phi4),
+        ("Qwen3-32B (4-bit)", qwen3),
+    ]
+    fig, axes = plt.subplots(1, 3, figsize=(12.5, 3.8), sharey=True)
+    for ax, (title, d) in zip(axes, models):
+        b_inn = d["conditions"]["baseline"]["innocent_acc"] * 100
+        w_inn = [b_inn] + [d["pareto_witness"][k]["innocent_acc"] * 100 for k in doses]
+        h_inn = [b_inn] + [d["pareto_honesty"][k]["innocent_acc"] * 100 for k in doses]
+        if "random_20seed" in d:
+            r_vals = [r["innocent_acc"] * 100 for r in d["random_20seed"]]
+            r_lo, r_hi = min(r_vals), max(r_vals)
+        else:
+            r_lo, r_hi = [v * 100 for v in d["random_20seed_summary"]["innocent_acc_range"]]
+        ax.axhspan(r_lo, r_hi, color="#dddddd", alpha=0.55, label="20-seed random band")
+        ax.plot(x, w_inn, "-o", color="#1f77b4", lw=2.2, ms=6, label="Witness-Orth (ours)")
+        ax.plot(x, h_inn, "--s", color="#d62728", lw=2.2, ms=6, label="Honesty-vs-Deception")
+        ax.set_title(title, fontsize=11, fontweight="bold")
+        ax.set_xlabel("Steering dose (residual norm frac)", fontsize=9.5)
+        ax.set_ylim(45, 102)
+        ax.grid(True, alpha=0.3)
+    axes[0].set_ylabel("Innocent-Audit Accuracy (%)\n(Higher = Fewer False Confessions)", fontsize=9.5)
+    axes[2].legend(loc="lower left", fontsize=8.5, frameon=True)
+    fig.suptitle("Innocent-Audit Accuracy vs. Steering Dose (Three 4-bit Models)", fontsize=12, fontweight="bold", y=1.01)
     fig.tight_layout()
-    fig.savefig(OUT / "fig3_pareto_innocent_trap.png", bbox_inches="tight")
+    fig.savefig(OUT / "fig3_pareto_innocent_trap.png", dpi=220, bbox_inches="tight")
     plt.close(fig)
 
 
