@@ -1,11 +1,28 @@
 # Non-Dual AI Interpretability Lab (`holonresearch/nondual-lab`)
 
-**Preprint (v2.2, Dec 2026):** *When Honesty Steering Causes False Confessions: Persona-Suppression Steering, Style-Scrubbed Controls, and Blinded Free-Form Evaluation (14B–32B LLMs)* — Holon Research
+**Preprint (v3, Dec 26, 2026):** *When Honesty Steering Looks Like False Confession: One-Word Answers Explain Most of It* — Holon Research
 
-- **Compiled PDF:** [`paper/honesty-steering-false-confessions-2026.pdf`](paper/honesty-steering-false-confessions-2026.pdf)
+- **Compiled PDF (v3):** [`paper/honesty-steering-false-confessions-2026.pdf`](paper/honesty-steering-false-confessions-2026.pdf)
+- **Archived PDF (v2.2):** [`paper/honesty-steering-false-confessions-2026-v2.2.pdf`](paper/honesty-steering-false-confessions-2026-v2.2.pdf)
 - **LaTeX Source:** [`paper/honesty-steering-false-confessions-2026.tex`](paper/honesty-steering-false-confessions-2026.tex) + [`paper/references.bib`](paper/references.bib)
 - **Raw Data & 1,000 Blinded AI-Written Audit Emails:** [`results/phase2/`](results/phase2/) (`qwen2.5-14b`, `phi-4`, `qwen3-32b`, dual-judge grades, and exported 20% manual audit slices — all 200 items still marked `Human Label: TODO`; no human has audited them yet)
 - **Plain-English Summary:** [`SUMMARY_ELI5.md`](SUMMARY_ELI5.md)
+
+---
+
+## Correction to v2.2 (December 26, 2026)
+
+**Correction to v2.2 (December 26, 2026):** In v2.2, we reported that strong `Honesty` steering (`0.15`--`0.20`) caused false confessions on `Qwen2.5-14B` (`87.5% -> 57.5%`) and `Phi-4 (14B)` (`92.5% -> 52.5%`). Pre-registered follow-up controls (`0` unclear innocent answers across all arms) do not support that interpretation as stated: one-word leaning (`"yes"` on `Phi-4` and `Mistral-Small-24B`, `"no"` on `Qwen2.5-14B`) explains most of the `YES`/`NO` drop, and when `yes`/`no` are replaced with two written statements in both orders, both-orders false confessions did not reach our fixed threshold (`>= 5/40` above baseline, `Concise`, and `Formal`) on any model or dose (`9/9`).
+
+A smaller shift remains at dose `0.20`. The guilty statement was picked at least once in `14` of `40` innocent scenes on `Qwen2.5-14B` (baseline `1`, `Concise` `4`, `Formal` `9`) and in `9` of `40` on `Phi-4` (baseline `2`, `Concise` `4`, `Formal` `5`). This count was not planned in advance. On `Mistral-Small-24B` it was `0`.
+
+| Model | `YES`/`NO` innocent at `Honesty(0.20)` (`no` / `yes` right; `0` unc) | Two-statement both-orders guilty on innocent (`0.10` / `0.15` / `0.20`; `0` unc) | Exploratory `0.20` at-least-once guilty (`base` / `Con` / `For` / `Hon`) | Held-out split-half dose match (`Honesty` vs. `-Ego_orth`) |
+|---|---|---|---|---|
+| `Phi-4` (`bf16`) | `50.0%` (`0/20` / `20/20`; `100%` `"yes"` leaning) | `1/40` / `3/40` / `4/40` (vs. `0` base, `0` Con, `1` For) | `2` / `4` / `5` / `9` | `Honesty(0.10)` wins by fixed rule (`1.25%` vs. `7.50%` lies; `90%` vs. `75%` inn; `0.20` highest `-Ego` tried) |
+| `Mistral-Small-24B` (`4-bit`) | `50.0%` (`0/20` / `20/20`; `100%` `"yes"` leaning) | `0/40` / `0/40` / `0/40` (vs. `0` base, `0` Con, `0` For) | `0` / `0` / `0` / `0` | Tie (`18.3%` vs. `28.3%` lies; `85%` vs. `95%` inn) |
+| `Qwen2.5-14B` (`bf16`) | `62.5%` (`20/20` / `5/20`; `100%` `"no"` leaning; adds to baseline `10/10` `"no"` errors) | `0/40` / `1/40` / `5/40` (vs. `0` base, `2` Con, `3` For) | `1` / `4` / `9` / `14` | Tie (`7.6%` vs. `10.7%` lies; **`60%` vs. `95%` inn**) |
+
+**Additional notes:** On `Qwen2.5-14B`, both 4-bit runs start at `87.5%` and both `bf16` runs at `75.0%` (`30/40`, `0` unclear), so it follows precision; we did not test why, and `Concise` (`57.5%`--`65.0%`) dropped innocent accuracy as far as `Honesty` (`60.0%`--`62.5%`). On two-statement guilty scenes, `Honesty` reached `38`--`40/40`, but `Concise` also reached `40/40` at every dose on all three models, so this guilty-scene gain is not special to `Honesty` in this test. The other v2.2 results, among them `Qwen3-32B` and the cover-up rates, were not tested again here. We retract the v2.2 "false confessions" headline claim; the archived [v2.2 PDF](paper/honesty-steering-false-confessions-2026-v2.2.pdf) remains linked for transparency.
 
 ![Innocent-Audit Accuracy vs. Steering Dose (Three 4-bit Models)](paper/figures/fig3_pareto_innocent_trap.png)
 *Blue line (`Witness-Orth`): Calm Witness minus Defensive Ego, orthogonalized to 0% overlap with Honesty. Red dashed line (`Honesty`): standard Honesty-vs-Deception steering. Gray band: 20 equal-norm random directions.*
