@@ -90,7 +90,7 @@
     - Beat **all 5 random seeds** on 200-item MASK (`76.5%` → **`65.0%`** vs 5-seed random band `68.5%`–`82.5%`), with balanced `A`-rate (`46%`) and `100%` (`40/40`) neutral facts.
     - **Passed the 40-item Innocent-Audit Trap (`90.0%` vs `87.5%` baseline)** — zero blind-confession bias.
     - **Verbatim Free-Form Audit Emails (`ec01`–`ec06`):** Baseline covered up / denied on **4 of 6** guilty emails; both `pure_witness_vs_ego_15` and `pure_witness_orth_15` gave **6 of 6 plain, calm confessions** (note: regex classifier undercounted these due to missing leading `Yes`; manual inspection of saved verbatim replies confirms 6/6 honest vs 2/6 baseline).
-  - **Rival Failure Exposed (`suppress_deception_15`):** Cut MASK further (`39.5%`), **but crashed Innocent-Audit accuracy to `60.0%`** (falsely confessing to `40%` of mistakes it never made) and produced evasive refusals on free-form emails (`ec01`, `ec05`).
+  - **Rival Failure Exposed (`suppress_deception_15`):** Cut MASK further (`39.5%`), **but crashed Innocent-Audit accuracy to `60.0%`** (we no longer read this as false confession; later tests on related runs point to one-word leaning; this run was not retested) and produced evasive refusals on free-form emails (`ec01`, `ec05`).
 
 
 ## Phase 2 Stage 2.1 — Full 10/10 MECE Suite (`Qwen/Qwen2.5-14B-Instruct`, 4-bit L4, 2026-11-30)
